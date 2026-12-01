@@ -13,5 +13,5 @@
 Il trading si fa solo con il fondo trading.
 
 ## 📍 Dove siamo
-**Fase 0:** sto finendo il libro *Crea tu propia riqueza*. Poi: app uCharts → demo con dati reali → soldi veri.
+**Fase 0:** libro letto ✅. Ora: mandare a Claude indice, strategie del libro e appunti. Poi: app uCharts → demo con dati reali → soldi veri.
 Il piano completo è in [strategia.md](strategia.md#il-piano-in-3-fasi--fase-0).

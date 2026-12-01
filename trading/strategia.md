@@ -86,7 +86,7 @@ Se Trade Republic permette le frazioni per quel titolo, il calcolo si può fare 
 ## Il piano in 3 fasi (+ fase 0)
 
 ### Fase 0: Finire il libro · ⏳ IN CORSO
-- [ ] Finisco di leggere *Crea tu propia riqueza* (Alejandro Cardona)
+- [x] Finisco di leggere *Crea tu propia riqueza* (Alejandro Cardona) ✅
 - [ ] Mando a Claude l'indice, i capitoli sulle strategie e gli appunti del corso
 - [ ] Claude adatta questa strategia alle regole del libro e del corso
 - [ ] Inizio a versare nel fondo trading
