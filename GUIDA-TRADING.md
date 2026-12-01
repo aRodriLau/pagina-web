@@ -193,3 +193,21 @@ Stessa pizzeria, un anno di attività:
 - ⚠️ Ricavi che salgono ma utile che scende → i costi crescono più delle vendite.
 - ⚠️ Ricavi alti ma utile negativo → vende tanto ma perde soldi (tipico di aziende giovani: rischiose).
 - L'utile netto è il numero sopra la linea di ROE e ROA: **ROE = utile netto ÷ patrimonio**.
+
+---
+
+## MACD in parole semplici
+
+Il **MACD** è un indicatore che sta sotto il grafico e mostra se la **spinta** del prezzo sta cambiando.
+Ha due linee:
+- **linea MACD** (veloce): differenza tra due medie mobili (12 e 26 periodi);
+- **linea di segnale** (lenta): media a 9 periodi della linea MACD.
+
+| Cosa vedi | Significato |
+|---|---|
+| La MACD **incrocia sopra** la linea di segnale | la spinta torna al rialzo → possibile **acquisto** |
+| La MACD **incrocia sotto** la linea di segnale | la spinta si indebolisce → possibile **vendita** |
+| Incrocio al rialzo **sotto lo zero** | più forte: arriva dopo una discesa (zona economica) |
+
+Impostazione standard: **MACD (12, 26, 9)**. Da solo dà molti falsi segnali: si usa come **conferma**
+insieme a canale, martello e media 100, come insegna il libro.

@@ -22,24 +22,31 @@ Altrimenti **non si guarda nemmeno il resto**:
 - [ ] Si vede un **canale rialzista**: posso tracciare una linea sotto i minimi e una parallela sopra i massimi
 
 ### 2. SETUP: il prezzo è nella "zona economica"
-- Il prezzo scende fino alla **linea inferiore del canale** (le frecce verdi del Grafico 20 del libro).
-- Meglio ancora se lì vicino c'è anche una **media mobile** (20 o 40): due supporti insieme.
+- Il prezzo scende fino alla **linea inferiore del canale** (frecce verdi dei Grafici 20 e 21).
+- Meglio ancora se lì c'è anche la **media mobile a 100 giorni**: per il libro è il supporto più preciso
+  (sull'S&P 500, quando il prezzo la tocca, tende a rimbalzare).
+- **Due supporti insieme** (linea del canale + media 100) = zona di acquisto più forte.
 
-### 3. SEGNALE: il prezzo rimbalza sulla linea
-Aspetto un segno che i compratori sono tornati, per esempio:
-- **Martello** sulla linea inferiore, oppure
-- **Engulfing rialzista**, oppure
-- una candela verde che chiude chiaramente sopra la candela precedente.
+### 3. SEGNALE: la "entrada perfecta" (i 5 punti del libro)
+Più punti sono veri insieme, più il segnale è forte:
+- [ ] **a. Martello** sulla parte bassa del canale / sulla media 100
+- [ ] **b. Candela verde dopo il martello**: conferma il rimbalzo. **Senza questa non si entra.**
+- [ ] **c. MACD**: la linea MACD incrocia **verso l'alto** la linea di segnale (meglio se sotto lo zero)
+- [ ] **d. Conferma oraria** (grafico a 1 ora, medie 20/40/100):
+  - la media **20 incrocia sopra la 40** (i prezzi hanno smesso di scendere), **oppure**
+  - il prezzo **rompe verso l'alto la linea ribassista** tracciata sui massimi decrescenti della discesa
+    (è il "dato più esatto" che il libro usa per sapere **dove** comprare)
 
-*(Da completare con il capitolo "Entrada perfecta" del libro.)*
+**Minimo per entrare:** a + b, più almeno uno tra c e d.
 
 ### 4. ENTRATA E RISCHIO: misuro prima di comprare
-- **Entrata:** poco sopra il massimo della candela segnale.
-- **Stop loss:** poco sotto la linea inferiore del canale / il minimo della candela segnale.
+- **Entrata:** sopra il massimo della candela verde di conferma (o alla rottura della linea ribassista oraria).
+- **Stop loss:** poco sotto il **minimo del martello** / la linea inferiore del canale.
 - **Obiettivo:** la **linea superiore del canale** (la "zona cara").
 - **Rapporto recompensa/riesgo** = (obiettivo − entrata) ÷ (entrata − stop).
   - Il libro mostra un esempio a **6,5 : 1**.
   - La mia regola minima: **almeno 2 : 1**, altrimenti **non entro**.
+- **Durata attesa:** secondo il libro le salite durano circa **3-4 settimane**.
 
 ### 5. USCITA: disciplina (dal libro)
 | | Cosa faccio |
@@ -48,6 +55,19 @@ Aspetto un segno che i compratori sono tornati, per esempio:
 | **Tocca lo stop** | **Vendo, senza discutere.** *"Meglio perdere una parte che perdere tutto"* |
 | **Arriva a metà strada** verso l'obiettivo | sposto lo stop al **prezzo di entrata** (da lì non posso più perdere) |
 | **Il canale si rompe** (chiusura netta sotto la linea inferiore e sotto la media 100) | esco: la tendenza è cambiata |
+| **Dopo 5 settimane** non è arrivato all'obiettivo | esco o stringo lo stop: la salita "normale" (3-4 settimane) non è arrivata |
+
+---
+
+## Gestione del denaro (le leggi del libro)
+1. **Metto sul conto di investimento solo quello che sono disposto a rischiare.**
+2. **Mai indebitarsi** per investire.
+3. **Mai investire cifre** che, se le perdo, mi farebbero stare male mentalmente, emotivamente o fisicamente.
+4. **Mai usare soldi di amici o familiari.**
+5. **Iniziare piccolo**, poi crescere: il libro dice che con 500 $ si inizia con posizioni da **50-100 $**,
+   e si passa a posizioni più grandi solo **dopo risultati positivi**.
+   → Per noi: demo prima, poi rischio **0,5%**, poi **1%**.
+6. Decido con **fatti reali** (il grafico, le regole), **non con opinioni o emozioni**.
 
 ---
 
@@ -101,11 +121,14 @@ Stessa strategia, stesso rapporto 6,5 : 1, ma **con un rischio che puoi sostener
 - [x] Finisco di leggere *Crea tu propia riqueza* (Alejandro Cardona) ✅
 - [x] Mando a Claude il capitolo sulla tendenza ✅
 - [x] Claude adatta la strategia al libro (v2 "Canale rialzista") ✅
-- [ ] Mando il capitolo **"Entrada perfecta"**, la parte sul **Money Management in Options** e gli appunti del corso
+- [x] Mando il capitolo **"Entrada perfecta"** e il Money Management ✅
+- [ ] Mando la parte sul **Money Management in Options** e gli appunti del corso
 - [ ] Inizio a versare nel fondo trading
 
 ### Fase 1: Imparare a leggere (settimane 1-4) · nessuna operazione
-- [ ] Imposto uCharts: candele, **giornaliero**, medie **20/40/100/200**, volume, strumento linee per i canali
+- [ ] Imposto uCharts: candele, **giornaliero**, medie **20/40/100/200**, volume, **MACD (12, 26, 9)**, strumento linee per i canali
+- [ ] Imparo a passare al grafico **a 1 ora** (medie 20/40/100) e a tracciare una **linea ribassista**
+- [ ] Per ogni azienda scopro **quale media rispetta di più** (il libro: SPY rispetta la 100; per Nvidia o ASML potrebbe essere un'altra)
 - [ ] Analizzo con Claude i grafici delle 5 aziende della watchlist e compilo le schede
 - [ ] Trovo nel passato di ogni grafico **almeno 2 esempi** di canale rialzista con rimbalzo sulla linea inferiore (vinti o persi)
 
@@ -135,15 +158,21 @@ mai con knock-out.
 
 ```
 TITOLO: __________   DATA: __________
-[ ] 1. Tendenza al rialzo: massimi e minimi crescenti
-[ ] 2. Prezzo sopra MA 20 / 40 / 100 / 200 (almeno 100 e 200)
-[ ] 3. Canale rialzista tracciato (linea sotto + linea sopra)
-[ ] 4. Prezzo vicino alla linea INFERIORE (zona economica)
-[ ] 5. Segnale di rimbalzo (martello / engulfing / chiusura forte)
+TENDENZA (giornaliero)
+[ ] Massimi e minimi crescenti
+[ ] Prezzo sopra MA 100 e MA 200 (meglio sopra tutte: 20/40/100/200)
+[ ] Canale rialzista tracciato (linea sotto + linea sopra)
+ZONA
+[ ] Prezzo sulla linea INFERIORE del canale e/o sulla MA 100
+ENTRADA PERFECTA
+[ ] a. Martello            [ ] b. Candela verde di conferma (obbligatoria)
+[ ] c. MACD incrocia su    [ ] d. Orario: MA20 sopra MA40 o rottura linea ribassista
+NUMERI
        Entrata:                                  ______
-       Stop (sotto la linea inferiore):          ______
-       Obiettivo (linea superiore):              ______
+       Stop (sotto il minimo del martello):      ______
+       Obiettivo (linea superiore del canale):   ______
        Recompensa / riesgo  (min. 2 : 1):        ______
        Quote (position-sizer, rischio 1%):       ______
 [ ] Operazioni aperte < 3 e AI < 30% del fondo
+[ ] Sto decidendo con i fatti, non con la paura o l'euforia
 ```

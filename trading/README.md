@@ -14,5 +14,5 @@
 Il trading si fa solo con il fondo trading.
 
 ## 📍 Dove siamo
-**Fase 0:** libro letto ✅, strategia v2 "Canale rialzista" dal libro ✅. Manca: capitolo "Entrada perfecta", opzioni, appunti del corso. Poi: app uCharts → demo con dati reali → soldi veri.
+**Fase 0:** libro letto ✅, strategia v2 "Canale rialzista" dal libro ✅. Entrada perfecta e money management ✅. Manca: opzioni, appunti del corso. Poi: app uCharts → demo con dati reali → soldi veri.
 Il piano completo è in [strategia.md](strategia.md#il-piano-in-3-fasi--fase-0).

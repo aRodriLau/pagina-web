@@ -3,6 +3,17 @@
 *Riassunto personale in italiano. Il libro originale è in spagnolo.*
 
 ## Gestione del denaro (Money Management)
+**Legge delle finanze personali:** *metto sui conti di investimento solo quello che sono disposto a rischiare.*
+Chi fallisce con gli investimenti ha sempre violato questa regola (soldi non suoi, o soldi destinati ad altro).
+
+È raccomandabile:
+1. **Mai indebitarsi** per fare questi investimenti.
+2. **Non investire cifre** che, se perse, ti colpirebbero mentalmente, emotivamente e fisicamente.
+3. **Non usare soldi di amici o familiari.**
+
+**Iniziare piccolo:** con un conto da 500 $ non si mette tutto in una posizione. Si comincia con
+**50-100 $**, e quando arrivano risultati positivi si passa a posizioni più grandi, mentre si fa esperienza.
+
 - **Leva (apalancamiento):** fare più soldi con meno soldi. Il libro la tratta più avanti con le **opzioni**.
 - **Disciplina:** l'investitore disciplinato
   - **vende quando ha raggiunto l'obiettivo**, perché sa che i mercati salgono e scendono:
@@ -50,6 +61,36 @@ Il libro si concentra sulla **tendenza al rialzo**.
 - **"Opzioni con rischi limitati":** è vero che chi compra un'opzione può perdere al massimo quello che ha pagato,
   ma **può perderlo tutto** (100%), e spesso succede. Il rischio è limitato, non piccolo.
 - **SPY non si compra su Trade Republic** (ETF americano): si usa un ETF S&P 500 UCITS.
+- **La media 100 e i "10-15 $ in 3-4 settimane" valgono per l'SPY nel 2009-2015**, un periodo di forte rialzo.
+  Ogni titolo ha il suo carattere: Nvidia si muove molto più dell'S&P 500. Per ogni azienda verifichiamo
+  **sul suo grafico** quale media rispetta e quanto durano i rimbalzi.
+- **Il grafico orario** richiede di guardare durante la giornata. Se lavori, puoi usare **allarmi di prezzo**
+  e controllare la sera: la conferma oraria rende l'entrata più precisa, ma non è obbligatoria.
+- **www.uoptions.co** citato nel libro è il sito dell'autore (vende corsi): normale, ma è promozione.
+- Il libro usava **freestockcharts.com**; con **uCharts** fai le stesse cose.
+
+## Entrada perfecta (pag. 82-88)
+Il lavoro è **comprare quando il mercato è "in offerta"** (zona economica), ma prima servono conferme.
+
+**I 5 punti:**
+1. **Tendenza chiara** e prezzi che rimbalzano sulla parte bassa del canale (Grafico 21).
+2. **Martello** nella parte bassa del canale, seguito da una **candela verde** che conferma il rimbalzo.
+3. Sull'SPY la media che mostra meglio i rimbalzi è la **media mobile a 100** (giornaliero).
+4. **MACD**: conferma zona di acquisto o vendita (frecce verdi quando coincide con gli altri indicatori).
+5. Vicino alla media 100 sul giornaliero, si passa al grafico **orario (hourly)** e si guarda
+   l'**incrocio delle medie** che mostra che i prezzi non scendono più e confermano il cambio di tendenza.
+
+**Cosa succede dopo (secondo la storia dell'SPY, 2009-2015):**
+- le salite durano circa **3-4 settimane**, con un movimento medio di **10-15 $** → area di guadagno;
+- sul giornaliero, toccando la media 100, salita di circa **10 punti**;
+- sull'orario contano di più le medie **20 e 40** (soprattutto la 40): salite di **2-6 punti** in poche ore.
+
+**Strumento in più per il "trade perfetto":** S&P 500, Nasdaq e Dow Jones tendono a rispettare la media 100,
+**ma non sempre**. Per sapere **esattamente dove comprare** si tracciano le **linee ribassiste sul grafico orario**
+(la linea che unisce i massimi decrescenti della discesa): quando il prezzo la rompe verso l'alto, si compra.
+
+**Altre regole viste a margine:** decisioni basate su **fatti reali, non opinioni personali**; non lasciare
+che le emozioni guidino le decisioni.
 
 ## Glossario del libro
 | Spagnolo | Italiano |
@@ -64,8 +105,14 @@ Il libro si concentra sulla **tendenza al rialzo**.
 | apalancamiento | leva |
 | gerencia del dinero | gestione del denaro (money management) |
 | utilidades | utili, guadagni |
+| vela martillo | candela martello |
+| MCDA / MACD | indicatore MACD |
+| tiempo hora (hourly) | grafico orario (1 candela = 1 ora) |
+| línea bajista | linea ribassista (trendline sui massimi decrescenti) |
+| zona de compra / venta | zona di acquisto / vendita |
 
 ## Da aggiungere
-- [ ] Capitolo "Entrada perfecta…" (come entrare nel momento giusto)
+- [x] Capitolo "Entrada perfecta" ✅
+- [x] Gerencia del dinero ✅
 - [ ] Money Management in Options
 - [ ] Appunti del corso
