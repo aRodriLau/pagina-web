@@ -9,6 +9,7 @@
 | [strategia.md](strategia.md) | ⭐ La strategia "Canale rialzista" (dal libro), regole e checklist |
 | [routine-quotidiana.md](routine-quotidiana.md) | 📅 Cosa fare ogni mattina, sera e weekend |
 | [appunti/libro-cardona.md](appunti/libro-cardona.md) | 📚 Riassunto del libro + note critiche |
+| [appunti/seminario-dicembre-2026.md](appunti/seminario-dicembre-2026.md) | 📝 Modello per gli appunti del seminario |
 | [fondo-trading.md](fondo-trading.md) | 💶 Il fondo trading fino a 1.000 € |
 | [watchlist.md](watchlist.md) + [schede/](schede/) | 🏢 Le aziende che studiamo |
 | [diario-simulato.md](diario-simulato.md) | 📝 Le operazioni demo |

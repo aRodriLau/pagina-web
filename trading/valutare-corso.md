@@ -34,3 +34,41 @@ ti dà qualcosa che **non hai già** (libro + corso Generando Riqueza + questo p
 
 Se decidi di farlo, mandami il **programma**: lo confrontiamo con quello che sai già
 e prepariamo le domande da fare all'insegnante.
+
+---
+
+## Analisi dell'offerta (dicembre 2026)
+
+**Cosa include:**
+- Seminario online di 2 giornate, **5 e 6 dicembre**, più la registrazione per ripassarlo
+- Strategie avanzate di **opzioni**: call, put e *gaps* (salti di prezzo all'apertura)
+- Videoteca con più di 60 video
+- **3 settimane di lezioni dal vivo** con studi speciali:
+  1. **Modelo de los Earnings**: trimestrali delle grandi aziende tecnologiche
+  2. **Reporte de inflación** (CPI) e reazione del mercato
+  3. **Reunión de la FED**: decisioni sui tassi e reazione del mercato
+
+**✅ Punti a favore**
+- Lezioni **dal vivo** e registrazioni: puoi fare domande e ripassare.
+- Argomenti **nuovi** rispetto al libro: trimestrali, inflazione e Fed sono proprio gli eventi
+  della nostra [routine](routine-quotidiana.md#️-eventi-da-conoscere).
+- Nel testo non ci sono promesse di guadagno.
+
+**⚠️ Punti di attenzione**
+- Il cuore è **opzioni avanzate** e trading sugli eventi (trimestrali, gap): sono le operazioni
+  **più rischiose**. Nella trimestrale il prezzo può saltare oltre lo stop, e le opzioni comprate prima
+  dell'evento perdono valore subito dopo anche se hai indovinato la direzione ("IV crush").
+- Nel nostro percorso le opzioni sono la **fase 4**: dovresti ancora iniziare la demo.
+- Data vicinissima (5 dicembre): non c'è tempo di fare prima la demo.
+
+**❓ Da chiedere prima di pagare**
+- [ ] Per quanto tempo restano disponibili **registrazione e videoteca**? (ideale: almeno 1 anno)
+- [ ] C'è un **rimborso**?
+- [ ] C'è una parte sulla **gestione del rischio** con le opzioni?
+- [ ] Il seminario si **ripete** nel 2027? (se sì, puoi fare prima la demo)
+- [ ] Dopo le 3 settimane ci sono **altri pagamenti** (abbonamenti, segnali, gruppi)?
+- [ ] I 700 € comprendono **tutto** quello che c'è nella lista?
+
+**Se lo compri, la regola:** è **studio**, non trading. Niente operazioni reali in opzioni o sulle trimestrali
+finché non hai finito le fasi 1-3 del percorso. Quello che impari su trimestrali, inflazione e Fed
+lo usi subito per sapere **quando non entrare** e per capire perché il mercato si muove.
