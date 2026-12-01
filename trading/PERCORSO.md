@@ -1,0 +1,57 @@
+# 🗺️ Il mio percorso passo per passo
+
+Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
+Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
+
+> 📍 **SEI QUI → Passo 5**
+
+---
+
+## FASE 0 · Le basi (teoria) ✅
+- [x] **Passo 1** – Leggere *Crea tu propia riqueza* → [appunti/libro-cardona.md](appunti/libro-cardona.md)
+- [x] **Passo 2** – Glossario: call, put, candele, ROA/ROE/ROI, ricavi, utile → [../GUIDA-TRADING.md](../GUIDA-TRADING.md)
+- [x] **Passo 3** – Scrivere la strategia → [strategia.md](strategia.md)
+- [x] **Passo 4** – Organizzare il portafoglio: nucleo (ETF + piano di accumulo) separato dal fondo trading → [fondo-trading.md](fondo-trading.md)
+
+## FASE 1 · Imparare a leggere i grafici (4 settimane, niente soldi)
+- [ ] **Passo 5** – 📖 [Lezione 1: candele e tendenza](lezioni/01-candele-e-tendenza.md)
+  - Esercizio: su uCharts trovare 3 martelli e 3 impiccati nel grafico di Microsoft
+- [ ] **Passo 6** – 📖 [Lezione 2: medie mobili e canali](lezioni/02-medie-mobili-e-canali.md)
+  - Esercizio: tracciare il canale di Microsoft e trovare quale media rispetta di più
+- [ ] **Passo 7** – 📖 [Lezione 3: la entrada perfecta](lezioni/03-entrada-perfecta.md)
+  - Esercizio: trovare nel passato 2 entrate perfette (una vinta, una persa) per ognuna delle 5 aziende
+- [ ] **Passo 8** – 📖 [Lezione 4: gestione del rischio](lezioni/04-gestione-del-rischio.md)
+  - Esercizio: calcolare quote e R/R per i 10 esempi del passo 7 con `position-sizer`
+- [ ] **Passo 9** – 📖 [Lezione 5: capire un'azienda](lezioni/05-capire-un-azienda.md)
+  - Esercizio: compilare la parte "fondamentali" delle 5 schede in [schede/](schede/)
+- [ ] **Passo 10** – Iniziare la [routine quotidiana](routine-quotidiana.md) e seguirla per 2 settimane
+
+## FASE 2 · Demo con dati reali (3 mesi, soldi finti)
+- [ ] **Passo 11** – Aprire la demo di uCharts con **1.000 €** finti
+- [ ] **Passo 12** – Prime 5 operazioni demo, ognuna annotata nel [diario](diario-simulato.md) **prima** di sapere come finisce
+- [ ] **Passo 13** – Revisione con Claude: cosa ha funzionato, cosa no → aggiornare la strategia
+- [ ] **Passo 14** – Altre 5+ operazioni demo (totale almeno 10)
+- [ ] **Passo 15** – Esame finale della demo (vedi sotto)
+
+**Esame per passare alla fase 3** (tutti sì):
+- [ ] Almeno 10 operazioni demo annotate
+- [ ] Stop loss rispettato in tutte
+- [ ] Risultato totale ≥ 0
+- [ ] So spiegare ogni operazione con le regole della strategia, non con "sentivo che..."
+- [ ] Fondo trading reale ≥ 1.000 €
+
+## FASE 3 · Soldi veri
+- [ ] **Passo 16** – Prime 10 operazioni reali con rischio **0,5%**
+- [ ] **Passo 17** – Revisione → se positivo, rischio **1%**
+- [ ] **Passo 18** – Revisione ogni 10 operazioni
+
+## FASE 4 · Avanzato (dopo almeno 6 mesi di fase 3 positivi)
+- [ ] Opzioni: call, put, protective put → skill `options-strategy-advisor`
+- [ ] Nuove strategie dal corso
+
+---
+
+## Altri documenti
+- 🎓 [Valutare il corso da 700 €](valutare-corso.md): checklist prima di pagare
+- 📅 [Routine quotidiana](routine-quotidiana.md)
+- 🏢 [Watchlist](watchlist.md) e [schede aziende](schede/)

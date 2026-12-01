@@ -1,0 +1,44 @@
+# Lezione 2 · Medie mobili e canali
+
+**Obiettivo:** capire dove il prezzo è "economico" e dove è "caro".
+
+## 1. La media mobile
+È la **media dei prezzi di chiusura** degli ultimi N giorni, ricalcolata ogni giorno.
+Sul grafico è una linea morbida che "segue" il prezzo.
+- **MA 20 e 40:** veloci, seguono il breve periodo.
+- **MA 100:** per il libro è il **supporto più preciso** sul giornaliero.
+- **MA 200:** il lungo periodo. Prezzo sotto la 200 = per noi **niente acquisti**.
+
+**Cosa guardare:**
+- Prezzo **sopra** tutte le medie, medie in ordine 20 > 40 > 100 > 200 e inclinate in su = tendenza rialzista sana.
+- Quando il prezzo scende **verso** una media e rimbalza, quella media fa da **supporto**.
+
+## 2. Il canale rialzista
+1. Trova almeno **2 minimi crescenti** e uniscili con una linea → **linea inferiore** (supporto).
+2. Traccia una **parallela** che tocchi i massimi → **linea superiore** (resistenza).
+3. Più volte il prezzo tocca le linee e rimbalza, più il canale è affidabile.
+
+| Zona | Dove | Cosa si fa |
+|---|---|---|
+| **Zona economica** | vicino alla linea inferiore (meglio se c'è anche la MA 100) | si cerca l'acquisto |
+| **Metà canale** | in mezzo | si aspetta |
+| **Zona cara** | vicino alla linea superiore | si vende (obiettivo) |
+
+**Il canale si rompe** quando il prezzo chiude nettamente sotto la linea inferiore **e** sotto la MA 100:
+la tendenza può essere cambiata → si esce.
+
+## 3. Ogni azienda ha il suo carattere
+Il libro ha osservato che l'**SPY** rispetta la MA 100. Non è detto che valga per tutti:
+un titolo più nervoso (Nvidia) può rimbalzare sulla 40, uno più lento (Microsoft) sulla 100 o sulla 200.
+**Lo scopriamo guardando il passato di ogni grafico.**
+
+## ✏️ Esercizio
+Microsoft, giornaliero, ultimi 1-2 anni, medie 20/40/100/200:
+1. Traccia il canale (linea inferiore + parallela superiore). Quante volte è stato toccato?
+2. Su quale media il prezzo è rimbalzato più spesso?
+3. Oggi il prezzo è in zona economica, a metà o in zona cara?
+
+## ❓ Domande di verifica
+1. Cosa significa che le medie sono "in ordine"?
+2. Perché è meglio comprare quando linea del canale e MA 100 coincidono?
+3. Quando consideri rotto un canale?
