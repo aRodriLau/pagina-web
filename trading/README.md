@@ -2,7 +2,8 @@
 
 | File | A cosa serve |
 |---|---|
-| [strategia.md](strategia.md) | ⭐ La strategia "Pullback sul trend", le regole e il piano in 3 fasi |
+| [strategia.md](strategia.md) | ⭐ La strategia "Canale rialzista" (dal libro), le regole e il piano |
+| [appunti/libro-cardona.md](appunti/libro-cardona.md) | Riassunto del libro di Cardona + note critiche |
 | [fondo-trading.md](fondo-trading.md) | Tieni traccia del fondo trading fino a 1.000 € |
 | [watchlist.md](watchlist.md) | Le aziende che stiamo studiando e a che punto siamo |
 | [schede/](schede/) | Una scheda per azienda: cosa fa, rischi, analisi del grafico |
@@ -13,5 +14,5 @@
 Il trading si fa solo con il fondo trading.
 
 ## 📍 Dove siamo
-**Fase 0:** libro letto ✅. Ora: mandare a Claude indice, strategie del libro e appunti. Poi: app uCharts → demo con dati reali → soldi veri.
+**Fase 0:** libro letto ✅, strategia v2 "Canale rialzista" dal libro ✅. Manca: capitolo "Entrada perfecta", opzioni, appunti del corso. Poi: app uCharts → demo con dati reali → soldi veri.
 Il piano completo è in [strategia.md](strategia.md#il-piano-in-3-fasi--fase-0).
