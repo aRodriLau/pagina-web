@@ -16,6 +16,7 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
 ## FASE 1 · Imparare a leggere i grafici (4 settimane, niente soldi)
 - [ ] **Passo 5** – 📖 [Lezione 1: candele e tendenza](lezioni/01-candele-e-tendenza.md)
   - Esercizio: su uCharts trovare 3 martelli e 3 impiccati nel grafico di Microsoft
+  - 📖 Poi: [Lezione 6: i pattern delle candele](lezioni/06-pattern-candele.md) (livello 1)
 - [ ] **Passo 6** – 📖 [Lezione 2: medie mobili e canali](lezioni/02-medie-mobili-e-canali.md)
   - Esercizio: tracciare il canale di Microsoft e trovare quale media rispetta di più
 - [ ] **Passo 7** – 📖 [Lezione 3: la entrada perfecta](lezioni/03-entrada-perfecta.md)

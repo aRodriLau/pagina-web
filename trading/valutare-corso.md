@@ -72,3 +72,13 @@ e prepariamo le domande da fare all'insegnante.
 **Se lo compri, la regola:** è **studio**, non trading. Niente operazioni reali in opzioni o sulle trimestrali
 finché non hai finito le fasi 1-3 del percorso. Quello che impari su trimestrali, inflazione e Fed
 lo usi subito per sapere **quando non entrare** e per capire perché il mercato si muove.
+
+---
+
+## 🚨 Truffe con falsi "professori" (WhatsApp / Telegram)
+Se ricevi materiale da un "professore" in un gruppo:
+- [ ] Verifica il nome della società sul **registro CONSOB** e sulla lista avvisi CONSOB/FCA.
+- [ ] **Mai** installare app o aprire conti su piattaforme indicate da loro: usa solo il tuo broker (Trade Republic).
+- [ ] **Mai** mandare soldi a un "assistente", né per "corsi VIP", né per "segnali", né per "sbloccare prelievi".
+- [ ] Diffida di screenshot di guadagni, testimonianze di altri membri, urgenza ("solo oggi").
+- [ ] Le vere società di gestione **non** insegnano trading nei gruppi WhatsApp.

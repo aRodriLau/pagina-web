@@ -5,7 +5,7 @@
 | File | A cosa serve |
 |---|---|
 | [PERCORSO.md](PERCORSO.md) | 🗺️ Il piano passo per passo, con checkbox |
-| [lezioni/](lezioni/) | 📖 5 lezioni da studiare, con esercizi e domande di verifica |
+| [lezioni/](lezioni/) | 📖 6 lezioni da studiare, con esercizi e domande di verifica |
 | [strategia.md](strategia.md) | ⭐ La strategia "Canale rialzista" (dal libro), regole e checklist |
 | [routine-quotidiana.md](routine-quotidiana.md) | 📅 Cosa fare ogni mattina, sera e weekend |
 | [appunti/libro-cardona.md](appunti/libro-cardona.md) | 📚 Riassunto del libro + note critiche |

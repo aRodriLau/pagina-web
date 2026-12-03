@@ -29,7 +29,9 @@ Altrimenti **non si guarda nemmeno il resto**:
 
 ### 3. SEGNALE: la "entrada perfecta" (i 5 punti del libro)
 Più punti sono veri insieme, più il segnale è forte:
-- [ ] **a. Martello** sulla parte bassa del canale / sulla media 100
+- [ ] **a. Pattern rialzista** sulla parte bassa del canale / sulla media 100: martello (il preferito dal libro),
+  oppure engulfing rialzista, piercing line, morning star, doji a libellula, fondo a pinzetta
+  (elenco completo: [Lezione 6](lezioni/06-pattern-candele.md))
 - [ ] **b. Candela verde dopo il martello**: conferma il rimbalzo. **Senza questa non si entra.**
 - [ ] **c. MACD**: la linea MACD incrocia **verso l'alto** la linea di segnale (meglio se sotto lo zero)
 - [ ] **d. Conferma oraria** (grafico a 1 ora, medie 20/40/100):
@@ -51,6 +53,7 @@ Più punti sono veri insieme, più il segnale è forte:
 ### 5. USCITA: disciplina (dal libro)
 | | Cosa faccio |
 |---|---|
+| **Pattern ribassista nella zona cara** (stella cadente, engulfing ribassista, stella della sera, impiccato…) | alzo lo stop sotto il minimo di quella candela; se arriva la conferma ribassista, vendo |
 | **Arriva all'obiettivo** (parte alta del canale) | **Vendo.** *"L'investitore disciplinato vende quando ha raggiunto l'obiettivo"* |
 | **Tocca lo stop** | **Vendo, senza discutere.** *"Meglio perdere una parte che perdere tutto"* |
 | **Arriva a metà strada** verso l'obiettivo | sposto lo stop al **prezzo di entrata** (da lì non posso più perdere) |
@@ -165,7 +168,7 @@ TENDENZA (giornaliero)
 ZONA
 [ ] Prezzo sulla linea INFERIORE del canale e/o sulla MA 100
 ENTRADA PERFECTA
-[ ] a. Martello            [ ] b. Candela verde di conferma (obbligatoria)
+[ ] a. Pattern rialzista  [ ] b. Candela verde di conferma (obbligatoria)
 [ ] c. MACD incrocia su    [ ] d. Orario: MA20 sopra MA40 o rottura linea ribassista
 NUMERI
        Entrata:                                  ______
