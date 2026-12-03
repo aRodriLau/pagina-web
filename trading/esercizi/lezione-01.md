@@ -115,6 +115,22 @@ ma il prezzo sotto la PM 100 → **regola 1 non soddisfatta: niente acquisti**.
 
 **Cosa aspettare:** il prezzo torna **sopra la PM 100** con conferma, oppure arriva alla PM 200 (viola).
 
+### Revisione 5: MSFT da agosto a oggi, vista larga (con PM 200)
+**Le 3 fasi del grafico:**
+| Fase | Periodo (circa) | Medie | Prezzo | Tendenza |
+|---|---|---|---|---|
+| 1. Salita | agosto → ottobre | tutte salgono, in ordine 20 > 40 > 100 > 200 | sopra la PM 20 | **rialzista** |
+| 2. Massimo e pausa | ottobre | la PM 20 si appiattisce | va di lato, poi un picco: grande verde + grande rossa | **in esaurimento** |
+| 3. Discesa | novembre → oggi | PM 20 sotto PM 40, entrambe giù; PM 100 sale ancora | massimi e minimi **più bassi**, ora **sotto la PM 100** | **ribassista (breve/medio)** |
+
+- Il picco (grande verde seguita da grande rossa) = segnale ribassista nella zona cara. Verificare se era
+  il giorno della **trimestrale** di Microsoft (fine ottobre).
+- Il prezzo è sceso **sotto** la zona di agosto (linea bianca): quel supporto è stato rotto.
+- Prossimo "pavimento": la **PM 200** (viola), ancora più in basso.
+- **Strategia:** regola 1 non soddisfatta → **nessun acquisto**. Si aspetta.
+- **Se avessi avuto un'operazione aperta**, la strategia ti avrebbe fatto uscire in fase 2-3
+  (pattern ribassista in zona cara, PM 20 sotto PM 40, rottura della PM 100) **con il guadagno della fase 1**.
+
 **Da fare:** simulare l'operazione con i prezzi reali (entrata, stop, obiettivo, quote con position-sizer).
 
 **Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.
