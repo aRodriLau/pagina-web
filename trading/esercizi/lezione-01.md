@@ -41,4 +41,30 @@ Data esercizio: __________
 -
 
 ## Correzione di Claude
-*(da compilare dopo la revisione)*
+
+### Revisione 1: screenshot MSFT, agosto-settembre 2026
+**Cosa hai visto:** dopo la grande candela rossa del **17 agosto**, dal 18 al 21 agosto ci sono candele
+piccole, poi dal **24 al 28 agosto** una salita forte (5 candele verdi) fino al massimo del periodo.
+**Osservazione giusta:** le candele piccole dopo una discesa hanno anticipato la ripartenza. ✅
+
+**Correzione: non sono martelli** ❌
+| Data | Cos'è davvero | Perché |
+|---|---|---|
+| 18 ago | **Doji** (croce) | apertura ≈ chiusura, ombre sopra **e** sotto → indecisione |
+| 19-20 ago | **Trottole** (spinning top) | corpo piccolo, ombre corte da entrambi i lati |
+| 21 ago | candela verde con ombra **superiore** più lunga | il martello ha l'ombra lunga **sotto** |
+
+Insieme formano una **base di indecisione**: i venditori del 17 agosto hanno smesso di spingere.
+Il segnale "vero" è arrivato il **24 agosto**: la prima verde che chiude **sopra** i massimi delle candele piccole
+(è la "candela di conferma" della strategia).
+
+**Il massimo:** la candela più alta è quella del **28 agosto** (il 27 è la grande verde che ci arriva).
+Dal segnale (24) al massimo (28): **5 giorni di borsa**.
+
+**Tendenza:** prezzo **sopra tutte le medie mobili**, medie in ordine e inclinate verso l'alto → **rialzista**.
+A settembre il prezzo rallenta e si appoggia sulla media gialla: pausa (laterale breve) dentro un trend rialzista.
+
+**La linea bianca:** hai unito il minimo del 18 al massimo del 28 agosto. Per il canale (Lezione 2) le linee
+si tracciano diversamente: una sotto **i minimi** (almeno 2) e una parallela sopra **i massimi**.
+
+**Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.
