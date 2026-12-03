@@ -123,8 +123,9 @@ ma il prezzo sotto la PM 100 → **regola 1 non soddisfatta: niente acquisti**.
 | 2. Massimo e pausa | ottobre | la PM 20 si appiattisce | va di lato, poi un picco: grande verde + grande rossa | **in esaurimento** |
 | 3. Discesa | novembre → oggi | PM 20 sotto PM 40, entrambe giù; PM 100 sale ancora | massimi e minimi **più bassi**, ora **sotto la PM 100** | **ribassista (breve/medio)** |
 
-- Il picco (grande verde seguita da grande rossa) = segnale ribassista nella zona cara. Verificare se era
-  il giorno della **trimestrale** di Microsoft (fine ottobre).
+- Il picco (grande verde seguita da grande rossa) = segnale ribassista nella zona cara.
+  Trimestrale Microsoft: **28 ottobre 2026 dopo la chiusura** → la reazione è nella candela del **29 ottobre**.
+  Da verificare toccando le candele su uCharts. Ipotesi di Claude dalla forma, non vista sul grafico.
 - Il prezzo è sceso **sotto** la zona di agosto (linea bianca): quel supporto è stato rotto.
 - Prossimo "pavimento": la **PM 200** (viola), ancora più in basso.
 - **Strategia:** regola 1 non soddisfatta → **nessun acquisto**. Si aspetta.

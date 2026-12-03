@@ -14,6 +14,14 @@
 - Si muove poco: ottima per imparare, meno "emozionante".
 - È già tra le prime posizioni del tuo FTSE All-World.
 
+## Trimestrali (earnings)
+| Trimestre | Data | Note |
+|---|---|---|
+| Q1 anno fiscale 2027 | **28 ottobre 2026**, dopo la chiusura | ricavi circa 92,3 mld $ (+19%), cloud +30%. La reazione si vede nella candela del **29 ottobre** |
+| Q2 anno fiscale 2027 | fine gennaio 2027 (**data stimata**, da confermare) | nessuna operazione nuova nei giorni prima |
+
+Fonte ufficiale delle date: sito *Microsoft Investor Relations* / comunicati di Microsoft.
+
 ## Analisi grafico settimanale (data: )
 - **Tendenza:** rialzista / ribassista / laterale
 - **Medie mobili 20/50/200 settimane:** prezzo sopra o sotto?
