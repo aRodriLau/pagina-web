@@ -3,6 +3,16 @@
 **Obiettivo:** capire dove il prezzo è "economico" e dove è "caro".
 
 ## 1. La media mobile
+
+**Stessa cosa, nomi diversi:**
+| Spagnolo (libro) | Italiano | Inglese (uCharts) |
+|---|---|---|
+| PM 20 · Promedio Móvil de 20 | MM 20 · Media Mobile a 20 | MA 20 · Moving Average 20 (o SMA 20) |
+
+Il numero = **quanti giorni** (sul grafico giornaliero) entrano nella media.
+
+**Esempio a mano (PM 5, cioè 5 giorni):** chiusure 10, 11, 12, 11, 13 → (10+11+12+11+13) ÷ 5 = **11,4**.
+Domani entra il nuovo giorno ed esce il più vecchio, e la media si ricalcola: per questo "si muove".
 È la **media dei prezzi di chiusura** degli ultimi N giorni, ricalcolata ogni giorno.
 Sul grafico è una linea morbida che "segue" il prezzo.
 - **MA 20 e 40:** veloci, seguono il breve periodo.
