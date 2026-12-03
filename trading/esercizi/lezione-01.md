@@ -124,13 +124,30 @@ ma il prezzo sotto la PM 100 → **regola 1 non soddisfatta: niente acquisti**.
 | 3. Discesa | novembre → oggi | PM 20 sotto PM 40, entrambe giù; PM 100 sale ancora | massimi e minimi **più bassi**, ora **sotto la PM 100** | **ribassista (breve/medio)** |
 
 - Il picco (grande verde seguita da grande rossa) = segnale ribassista nella zona cara.
-  Trimestrale Microsoft: **28 ottobre 2026 dopo la chiusura** → la reazione è nella candela del **29 ottobre**.
-  Da verificare toccando le candele su uCharts. Ipotesi di Claude dalla forma, non vista sul grafico.
+  ⚠️ **Correzione:** Claude aveva ipotizzato che fosse la trimestrale. Lo zoom con le date mostra che **non lo è**
+  (vedi Revisione 6).
 - Il prezzo è sceso **sotto** la zona di agosto (linea bianca): quel supporto è stato rotto.
 - Prossimo "pavimento": la **PM 200** (viola), ancora più in basso.
 - **Strategia:** regola 1 non soddisfatta → **nessun acquisto**. Si aspetta.
 - **Se avessi avuto un'operazione aperta**, la strategia ti avrebbe fatto uscire in fase 2-3
   (pattern ribassista in zona cara, PM 20 sotto PM 40, rottura della PM 100) **con il guadagno della fase 1**.
+
+### Revisione 6: zoom 26 ottobre - 16 novembre (con le date)
+| Data | Candela | Lettura |
+|---|---|---|
+| 28 ott | piccola verde (linea bianca) | sera: **trimestrale** |
+| 29 ott | rossa: apre **sopra** il 28 e chiude **sotto** | reazione alla trimestrale: aperta in alto, venduta. **Piccola**, non il picco |
+| 2 nov | **grande rossa**, chiude sotto la PM 40 | forte vendita |
+| 3 nov | verde, risale sopra la PM 40 | la PM 40 tiene (supporto) |
+| 4 nov | **grande verde con gap** al rialzo | salto improvviso (notizia? da verificare) |
+| 5 nov | **grande rossa** che chiude sotto l'apertura del 4 | cancella tutta la salita del 4: **gap riempito**, segnale ribassista forte |
+| 6-9 nov | piccole, doji con ombra sopra | i compratori non riescono a risalire: **massimo più basso** |
+| 10-16 nov | rosse, sotto la PM 20 e poi sotto la PM 40 | inizia la discesa |
+
+**Lezioni:**
+1. Un'ipotesi fatta "a occhio" va **sempre verificata con le date** (vale anche per Claude).
+2. Un **gap al rialzo cancellato il giorno dopo** = falsa partenza, molto ribassista.
+3. La trimestrale non sempre fa la candela più grande: qui la reazione vera è arrivata nei giorni dopo.
 
 **Da fare:** simulare l'operazione con i prezzi reali (entrata, stop, obiettivo, quote con position-sizer).
 

@@ -17,7 +17,7 @@
 ## Trimestrali (earnings)
 | Trimestre | Data | Note |
 |---|---|---|
-| Q1 anno fiscale 2027 | **28 ottobre 2026**, dopo la chiusura | ricavi circa 92,3 mld $ (+19%), cloud +30%. La reazione si vede nella candela del **29 ottobre** |
+| Q1 anno fiscale 2027 | **28 ottobre 2026**, dopo la chiusura | ricavi circa 92,3 mld $ (+19%), cloud +30%. La reazione si vede nella candela del **29 ottobre**: aperta in alto, chiusa in basso (piccola). Grandi movimenti poi il 2, 4 e 5 novembre |
 | Q2 anno fiscale 2027 | fine gennaio 2027 (**data stimata**, da confermare) | nessuna operazione nuova nei giorni prima |
 
 Fonte ufficiale delle date: sito *Microsoft Investor Relations* / comunicati di Microsoft.
