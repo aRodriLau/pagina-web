@@ -87,6 +87,18 @@ ma non ci è riuscito subito; il **21 settembre** ha superato la PM 20 ed è rip
 - Lezione: la conferma a volte arriva dopo qualche giorno. Si entra **solo** quando arriva, e solo se nel frattempo
   il prezzo non è sceso sotto il minimo del martello.
 
+### Revisione 3: zoom 16-30 settembre
+| Data | Candela | Lettura |
+|---|---|---|
+| 18 | rossa "normale" (ombre corte) | **non è un impiccato**: manca l'ombra lunga sotto |
+| 21 | verde, apre poco sopra la chiusura del 18 | il prezzo riparte |
+| 22 | rossa che apre **sopra il massimo** del 21 e chiude sotto la sua metà | **copertura nuvolosa**: allarme ribassista ⚠️ |
+| 23 | doji sulla PM 20 | indecisione |
+| 24 | piccola verde con ombra lunga sotto, tocca la **PM 40** e risale | **martello sulla PM 40** ✅ |
+| 25 | grande verde | **conferma forte** ✅ → segnale d'ingresso migliore del 21 |
+
+Lezione: il segnale "pulito" era **24-25 settembre** (martello sulla PM 40 + conferma), più vicino alla zona economica.
+
 **Da fare:** simulare l'operazione con i prezzi reali (entrata, stop, obiettivo, quote con position-sizer).
 
 **Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.

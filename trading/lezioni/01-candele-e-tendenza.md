@@ -17,6 +17,13 @@
 
 Su grafico giornaliero 1 candela = 1 giorno; su orario = 1 ora.
 
+### ⚠️ Il colore dipende SOLO dalla candela stessa
+- Verde/rossa confronta **apertura e chiusura dello stesso giorno**, **non** il giorno prima.
+- Una candela **rossa** può stare **più in alto** della verde precedente: vuol dire che quel giorno
+  ha aperto in alto (gap) ed è scesa durante la giornata.
+- Per sapere se il titolo è salito **rispetto a ieri** si confrontano le **chiusure** (è la % che mostra Trade Republic).
+- Parole giuste: **apertura** (open) e **chiusura** (close). "Entrata" è il prezzo a cui **tu** compri.
+
 ## 2. Le candele della nostra strategia
 | Candela | Forma | Dove conta | Significato |
 |---|---|---|---|
