@@ -31,7 +31,11 @@ Data esercizio: __________
 
 ## Domande di verifica
 1. Martello e impiccato hanno la stessa forma: cosa li distingue?
-   →
+   → *Risposta 1:* "il martello è sempre verde, l'impiccato rosso; danno segni di rialzo oppure di discesa"
+   → *Correzione:* significato ✅ (martello = possibile rialzo, impiccato = possibile discesa).
+     Colore ❌: **non conta il colore, conta DOVE si trova**. Martello = dopo una **discesa**;
+     impiccato = dopo una **salita**. Esempio: il martello del 16 settembre su MSFT era **rosso**.
+   → *Risposta 2:*
 2. Perché non si compra subito sul martello?
    →
 3. In quale tendenza la nostra strategia compra?
