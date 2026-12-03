@@ -67,4 +67,11 @@ A settembre il prezzo rallenta e si appoggia sulla media gialla: pausa (laterale
 **La linea bianca:** hai unito il minimo del 18 al massimo del 28 agosto. Per il canale (Lezione 2) le linee
 si tracciano diversamente: una sotto **i minimi** (almeno 2) e una parallela sopra **i massimi**.
 
+**Medie mobili (colori confermati):** 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200
+- Inizio agosto: la rossa (40) è **sotto** la verde (100) e la viola (200) → il trend si stava appena riprendendo.
+- Agosto: la gialla (20) e la rossa (40) salgono e superano le medie lente.
+- Circa **11 settembre**: la verde (100) supera la viola (200) → ora l'ordine è completo **20 > 40 > 100 > 200**.
+- Da quel momento il **filtro della strategia (regola 1) è soddisfatto**.
+- Settembre: il prezzo si appoggia sulla PM 20 (pausa). La "zona economica" del libro (PM 100) è più in basso.
+
 **Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.
