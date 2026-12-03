@@ -99,6 +99,22 @@ ma non ci è riuscito subito; il **21 settembre** ha superato la PM 20 ed è rip
 
 Lezione: il segnale "pulito" era **24-25 settembre** (martello sulla PM 40 + conferma), più vicino alla zona economica.
 
+### Revisione 4: MSFT, ultime settimane (discesa)
+| Media | Cosa fa | Significato |
+|---|---|---|
+| 🟡 PM 20 | è scesa **sotto** la PM 40 e punta giù forte | negli ultimi 20 giorni i prezzi sono più bassi della media di 2 mesi → **breve periodo ribassista** |
+| 🔴 PM 40 | piatta / in leggera discesa | il medio-breve periodo si sta indebolendo |
+| 🟢 PM 100 | **sale ancora** | i prezzi di 5 mesi fa (che escono dal calcolo) erano più bassi di quelli di oggi → il medio periodo è ancora positivo |
+| Prezzo | **sotto la PM 100** nelle ultime candele | ha rotto il "pavimento" del libro |
+
+**Diagnosi:** correzione (discesa) di breve periodo dentro un trend di medio periodo ancora rialzista,
+ma il prezzo sotto la PM 100 → **regola 1 non soddisfatta: niente acquisti**.
+
+**Penultima candela:** doji con ombra lunga sotto (tentativo di rimbalzo). **Ultima:** rossa che scende
+**sotto il minimo del doji** → tentativo **annullato** (esempio pratico della regola del minimo).
+
+**Cosa aspettare:** il prezzo torna **sopra la PM 100** con conferma, oppure arriva alla PM 200 (viola).
+
 **Da fare:** simulare l'operazione con i prezzi reali (entrata, stop, obiettivo, quote con position-sizer).
 
 **Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.
