@@ -74,4 +74,19 @@ si tracciano diversamente: una sotto **i minimi** (almeno 2) e una parallela sop
 - Da quel momento il **filtro della strategia (regola 1) è soddisfatto**.
 - Settembre: il prezzo si appoggia sulla PM 20 (pausa). La "zona economica" del libro (PM 100) è più in basso.
 
+### Revisione 2: dopo il 18 settembre (osservazione dello studente)
+**Cosa hai visto:** il prezzo **non** è sceso verso la PM 100. Ha provato a ripartire con un martello sulla PM 20,
+ma non ci è riuscito subito; il **21 settembre** ha superato la PM 20 ed è ripartita la salita.
+
+**Lettura di Claude** (dal primo screenshot):
+- La candela del **16 settembre** (rossa, corpo piccolo, ombra sotto) sulla **PM 20** è il martello: la PM 20 ha fatto da supporto. ✅
+- **17 e 18 settembre:** candele di indecisione → la conferma **non** è arrivata subito.
+- **21 settembre:** candela verde che supera i massimi dei giorni precedenti → **conferma**. ✅
+- Secondo la strategia: tendenza ✅, martello ✅, conferma ✅. Zona: **PM 20**, non PM 100/linea del canale
+  → **setup secondario** (valido in un trend forte, ma meno sicuro della zona economica del libro).
+- Lezione: la conferma a volte arriva dopo qualche giorno. Si entra **solo** quando arriva, e solo se nel frattempo
+  il prezzo non è sceso sotto il minimo del martello.
+
+**Da fare:** simulare l'operazione con i prezzi reali (entrata, stop, obiettivo, quote con position-sizer).
+
 **Da fare:** cercare ancora 3 martelli "veri" (ombra lunga **sotto**) e 3 impiccati nell'ultimo anno.
