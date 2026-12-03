@@ -38,3 +38,20 @@ un salto improvviso può superare lo stop.
 
 Trade Republic permette di comprare anche fuori da questi orari, ma con prezzi meno precisi.
 Meglio operare **durante** l'orario della borsa principale del titolo.
+
+---
+
+## 🔎 Come controllare un prezzo (es. il minimo del martello)
+**Leggere il prezzo di una candela (uCharts):** tocca o passa sopra la candela → in alto compaiono
+**O** (apertura), **H** (massimo), **L** (minimo), **C** (chiusura). Il minimo del martello è la **L**.
+
+**Il prezzo di adesso:** l'etichetta colorata sulla **scala dei prezzi a destra** del grafico
+(oppure la pagina del titolo su Trade Republic).
+
+**Il controllo ogni sera:** la **L** (minimo) della candela di oggi è sotto la **L** del martello?
+- No → il segnale è ancora valido, si aspetta la conferma.
+- Sì → segnale **annullato**, si cancella l'ordine.
+
+**Non stare a guardare tutto il giorno:** metti un **allarme di prezzo** poco sotto il minimo del martello
+(su Trade Republic: pagina del titolo → icona della campanella / avviso di prezzo; su uCharts se disponibile).
+Ti arriva una notifica solo se il prezzo ci scende.
