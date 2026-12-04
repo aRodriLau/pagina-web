@@ -41,7 +41,14 @@ Data esercizio: __________
    → *Correzione:* ✅ corretta. Da aggiungere: si aspetta la **candela verde di conferma** che chiude sopra il martello;
      se invece il prezzo scende **sotto il minimo del martello**, il segnale è annullato (esempi: MSFT 16→21 settembre e 24→25 settembre).
 3. In quale tendenza la nostra strategia compra?
-   →
+   → *Risposta:* "in una tendenza al rialzo, con il prezzo sopra le PM, magari in ordine PM20 > PM40 > PM100 > PM200; ma l'ordine perfetto è troppo ottimale"
+   → *Correzione:* ✅ corretta, e l'osservazione sull'ordine perfetto è giusta:
+     - **minimo obbligatorio:** prezzo sopra **PM100 e PM200**, massimi e minimi crescenti;
+     - **ordine 20 > 40 > 100 > 200:** è l'ideale (bonus), non obbligatorio;
+     - attenzione: al momento dell'acquisto il prezzo di solito **non** è lontano sopra la PM20, ma è **sceso** verso
+       una media (PM20/40/100): si compra nella **pausa** della salita, non quando è già in alto.
+
+## ✅ Lezione 1 completata
 
 ## Cosa ho imparato / dubbi
 -

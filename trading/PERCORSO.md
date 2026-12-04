@@ -3,7 +3,7 @@
 Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
 Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
 
-> 📍 **SEI QUI → Passo 5**
+> 📍 **SEI QUI → Passo 5: Lezione 6 (pattern), poi Passo 6: Lezione 2 (medie e canali)**
 
 ---
 
@@ -14,7 +14,7 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
 - [x] **Passo 4** – Organizzare il portafoglio: nucleo (ETF + piano di accumulo) separato dal fondo trading → [fondo-trading.md](fondo-trading.md)
 
 ## FASE 1 · Imparare a leggere i grafici (4 settimane, niente soldi)
-- [ ] **Passo 5** – 📖 [Lezione 1: candele e tendenza](lezioni/01-candele-e-tendenza.md)
+- [ ] **Passo 5** – 📖 [Lezione 1: candele e tendenza](lezioni/01-candele-e-tendenza.md) ✅ completata
   - Esercizio: su uCharts trovare 3 martelli e 3 impiccati nel grafico di Microsoft → [foglio esercizio](esercizi/lezione-01.md)
   - 📖 Poi: [Lezione 6: i pattern delle candele](lezioni/06-pattern-candele.md) (livello 1)
 - [ ] **Passo 6** – 📖 [Lezione 2: medie mobili e canali](lezioni/02-medie-mobili-e-canali.md)
