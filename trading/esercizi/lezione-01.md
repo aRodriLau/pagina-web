@@ -37,7 +37,9 @@ Data esercizio: __________
      impiccato = dopo una **salita**. Esempio: il martello del 16 settembre su MSFT era **rosso**.
    → *Risposta 2:*
 2. Perché non si compra subito sul martello?
-   →
+   → *Risposta:* "perché è ancora incerto quello che succede, bisogna aspettare: c'è una probabilità che rialzi o che si abbassi"
+   → *Correzione:* ✅ corretta. Da aggiungere: si aspetta la **candela verde di conferma** che chiude sopra il martello;
+     se invece il prezzo scende **sotto il minimo del martello**, il segnale è annullato (esempi: MSFT 16→21 settembre e 24→25 settembre).
 3. In quale tendenza la nostra strategia compra?
    →
 
