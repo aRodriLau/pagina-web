@@ -14,7 +14,11 @@
      - a metà canale l'obiettivo (linea superiore) è **vicino** → recompensa/riesgo troppo basso (es. 10 / 8 = 1,25 : 1, sotto il minimo 2 : 1);
      - "forma giusta nel posto sbagliato" = niente acquisto. Si aspetta che il prezzo torni nella zona economica.
 3. Hai un'azione in guadagno vicino alla parte alta del canale e compare una stella della sera. Cosa fai?
-   →
+   → *Risposta:* "è un segnale forte che ci sarà un ribasso"
+   → *Correzione:* lettura giusta ✅ ma manca l'**azione**, e "ci sarà" va detto "**potrebbe** esserci" (nessun pattern è una certezza).
+     Cosa si fa (regola 5): sei in **zona cara** + pattern ribassista forte con la conferma già dentro (la 3ª candela rossa)
+     → **vendi e incassi il guadagno**, oppure, se vuoi provare a restare, **alzi lo stop sotto il minimo della candela rossa**.
+     Il libro: "l'investitore disciplinato vende quando ha raggiunto l'obiettivo".
 4. Cosa ti dice una finestra rialzista (gap) mentre sei dentro un'operazione?
    →
 
