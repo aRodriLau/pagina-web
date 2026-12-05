@@ -3,13 +3,7 @@
 **Obiettivo:** guardare un grafico e capire in 10 secondi chi comanda: compratori o venditori.
 
 ## 1. Com'è fatta una candela
-```
-      │  ← ombra superiore (massimo del periodo)
-    ┌─┴─┐
-    │   │ ← corpo: tra apertura e chiusura
-    └─┬─┘
-      │  ← ombra inferiore (minimo del periodo)
-```
+![anatomia di una candela](img/anatomia.svg)
 - **Verde** (o bianca): chiude **sopra** l'apertura → hanno vinto i compratori.
 - **Rossa** (o nera): chiude **sotto** l'apertura → hanno vinto i venditori.
 - **Corpo lungo** = una parte ha vinto con forza. **Corpo piccolo** = indecisione.
@@ -25,12 +19,12 @@ Su grafico giornaliero 1 candela = 1 giorno; su orario = 1 ora.
 - Parole giuste: **apertura** (open) e **chiusura** (close). "Entrata" è il prezzo a cui **tu** compri.
 
 ## 2. Le candele della nostra strategia
-| Candela | Forma | Dove conta | Significato |
-|---|---|---|---|
-| **Martello** | corpo piccolo in alto, ombra sotto lunga almeno 2× il corpo, quasi niente ombra sopra | **dopo una discesa**, sulla parte bassa del canale | i venditori hanno spinto giù, i compratori hanno riportato su → possibile rimbalzo |
-| **Impiccato** | **identica** al martello | **dopo una salita**, nella parte alta | i compratori iniziano a cedere → attenzione, alza lo stop |
-| **Engulfing rialzista** | candela verde che copre tutto il corpo della rossa prima | dopo una discesa | i compratori hanno preso il controllo |
-| **Shooting star** | corpo piccolo in basso, ombra lunga sopra | dopo una salita | il prezzo è stato respinto in alto → possibile discesa |
+| Candela | Disegno | Forma | Dove conta | Significato |
+|---|---|---|---|---|
+| **Martello** | ![martello](img/martello.svg) | corpo piccolo in alto, ombra sotto lunga almeno 2× il corpo, quasi niente ombra sopra | **dopo una discesa**, sulla parte bassa del canale | i venditori hanno spinto giù, i compratori hanno riportato su → possibile rimbalzo |
+| **Impiccato** | ![impiccato](img/impiccato.svg) | **identica** al martello | **dopo una salita**, nella parte alta | i compratori iniziano a cedere → attenzione, alza lo stop |
+| **Engulfing rialzista** | ![engulfing-rialzista](img/engulfing-rialzista.svg) | candela verde che copre tutto il corpo della rossa prima | dopo una discesa | i compratori hanno preso il controllo |
+| **Shooting star** | ![stella-cadente](img/stella-cadente.svg) | corpo piccolo in basso, ombra lunga sopra | dopo una salita | il prezzo è stato respinto in alto → possibile discesa |
 
 **Regola d'oro:** una candela da sola non basta. Serve la **conferma** (la candela verde dopo il martello).
 

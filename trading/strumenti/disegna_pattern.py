@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Genera i disegni SVG dei pattern di candele usati nelle lezioni (trading/lezioni/img/).
+Ogni disegno: 3 candele di contesto (sbiadite) che mostrano il trend precedente + il pattern evidenziato.
+Uso: python3 trading/strumenti/disegna_pattern.py
+"""
+import os
+
+VERDE, ROSSO, BORDO = "#16a34a", "#dc2626", "#2563eb"
+OUT = os.path.join(os.path.dirname(__file__), "..", "lezioni", "img")
+
+
+def mirror(cs):
+    return [(100 - o, 100 - l, 100 - h, 100 - c) for o, h, l, c in cs]
+
+
+P = {}
+# --- rialzisti (contesto: discesa)
+P["martello"] = ("down", [(50, 52.3, 40, 52)])
+P["martello-invertito"] = ("down", [(42, 54, 41.7, 44)])
+P["doji-libellula"] = ("down", [(50, 50.4, 40, 50)])
+P["engulfing-rialzista"] = ("down", [(50, 51, 46, 47), (46, 54, 45, 53)])
+P["piercing-line"] = ("down", [(56, 57, 45, 46), (44, 53, 43, 52)])
+P["harami-rialzista"] = ("down", [(58, 59, 43, 44), (47, 52, 46, 51)])
+P["fondo-pinzetta"] = ("down", [(52, 53, 42, 45), (45, 51, 42, 50)])
+P["morning-star"] = ("down", [(60, 61, 48, 49), (46, 47.5, 44, 45.5), (48, 59, 47, 58)])
+P["morning-star-doji"] = ("down", [(60, 61, 48, 49), (45.5, 47, 44, 45.6), (48, 59, 47, 58)])
+P["tre-interni-rialzisti"] = ("down", [(60, 61, 44, 45), (47, 53, 46, 52), (52, 63, 51, 62)])
+P["tre-esterni-rialzisti"] = ("down", [(52, 53, 47, 48), (47, 56, 46, 55), (55, 61, 54, 60)])
+# --- ribassisti (contesto: salita)
+P["impiccato"] = ("up", [(52, 52.3, 40, 50)])
+P["stella-cadente"] = ("up", [(52, 62, 49.7, 50)])
+P["doji-lapide"] = ("up", [(50, 60, 49.6, 50)])
+P["engulfing-ribassista"] = ("up", mirror(P["engulfing-rialzista"][1]))
+P["copertura-nuvolosa"] = ("up", [(45, 55, 44, 54), (56, 57, 47, 48)])
+P["harami-ribassista"] = ("up", mirror(P["harami-rialzista"][1]))
+P["massimo-pinzetta"] = ("up", [(48, 58, 47, 55), (55, 58, 49, 50)])
+P["stella-della-sera"] = ("up", mirror(P["morning-star"][1]))
+P["tre-corvi-neri"] = ("up", [(60, 61, 52, 53), (54, 55, 46, 47), (48, 49, 40, 41)])
+P["tre-interni-ribassisti"] = ("up", mirror(P["tre-interni-rialzisti"][1]))
+P["tre-esterni-ribassisti"] = ("up", mirror(P["tre-esterni-rialzisti"][1]))
+P["advance-block"] = ("up", [(40, 49, 39.5, 48), (46, 53, 45.5, 52), (51, 55.5, 50.5, 54)])
+P["deliberazione"] = ("up", [(40, 49, 39.7, 48.5), (47, 56, 46.7, 55.5), (55.6, 57.5, 55.2, 56.2)])
+# --- continuazione rialzista (contesto: salita)
+P["tre-metodi-ascendenti"] = ("up", [(40, 52, 39.5, 51.5), (51, 51.5, 46, 46.5), (47.5, 48, 43.5, 44), (45, 45.5, 41.5, 42), (42.5, 57, 42, 56)])
+P["mat-hold"] = ("up", [(40, 52, 39.5, 51.5), (54, 54.5, 49.5, 50), (50.5, 51, 46.5, 47), (47.5, 48, 44.5, 45), (45.5, 58, 45, 57.5)])
+P["finestra-rialzista"] = ("up", [(40, 47, 39.5, 46.5), (50, 57, 49.5, 56)])
+P["gap-tasuki-rialzista"] = ("up", [(40, 47, 39.5, 46.5), (50, 57, 49.5, 56.5), (55, 55.5, 48, 48.5)])
+P["marubozu-bianco"] = ("up", [(40, 56, 40, 56)])
+P["tre-soldati-bianchi"] = ("up", mirror(P["tre-corvi-neri"][1]))
+
+
+def contesto(direzione, pattern):
+    o, h, l, c = pattern[0]
+    rng = max(x[1] for x in pattern) - min(x[2] for x in pattern)
+    st = max(3.0, min(7.0, rng * 0.45))
+    body, sh, gap = st * 0.8, st * 0.15, st * 0.2
+    out = []
+    if direzione == "down":
+        base = max(o, c) + gap
+        for i in (3, 2, 1):
+            top = base + st * i
+            out.append((top, top + sh, top - body - sh, top - body))
+    else:
+        base = min(o, c) - gap
+        for i in (3, 2, 1):
+            bot = base - st * i
+            out.append((bot, bot + body + sh, bot - sh, bot + body))
+    return out
+
+
+def svg(nome, direzione, pattern):
+    ctx = contesto(direzione, pattern)
+    tutte = ctx + pattern
+    lo = min(c[2] for c in tutte) - 3
+    hi = max(c[1] for c in tutte) + 3
+    W, H, step, bw, pad = 28 * len(tutte) + 30, 150, 28, 14, 15
+
+    def y(v):
+        return pad + (hi - v) / (hi - lo) * (H - 2 * pad)
+
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
+             f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+    x0 = 15 + len(ctx) * step - 6
+    x1 = 15 + len(tutte) * step - 8
+    parts.append(f'<rect x="{x0}" y="6" width="{x1 - x0}" height="{H - 12}" rx="6" fill="#eff6ff" stroke="{BORDO}" stroke-dasharray="4 3"/>')
+    for i, (o, h, l, c) in enumerate(tutte):
+        cx = 15 + i * step + step / 2 - 2
+        col = VERDE if c >= o else ROSSO
+        op = "0.35" if i < len(ctx) else "1"
+        top, bot = y(max(o, c)), y(min(o, c))
+        if bot - top < 1.5:
+            bot = top + 1.5
+        parts.append(f'<g opacity="{op}"><line x1="{cx}" y1="{y(h):.1f}" x2="{cx}" y2="{y(l):.1f}" stroke="{col}" stroke-width="2"/>'
+                     f'<rect x="{cx - bw / 2}" y="{top:.1f}" width="{bw}" height="{bot - top:.1f}" fill="{col}"/></g>')
+    parts.append("</svg>")
+    with open(os.path.join(OUT, nome + ".svg"), "w") as f:
+        f.write("\n".join(parts))
+
+
+def anatomia():
+    s = '''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" font-family="sans-serif" font-size="12">
+<rect width="420" height="220" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="70" y="22" text-anchor="middle" font-weight="bold" fill="#16a34a">VERDE</text>
+<line x1="70" y1="35" x2="70" y2="195" stroke="#16a34a" stroke-width="3"/><rect x="55" y="70" width="30" height="80" fill="#16a34a"/>
+<text x="95" y="40" fill="#111">massimo</text><text x="95" y="74" fill="#111">chiusura (fine)</text>
+<text x="95" y="150" fill="#111">apertura (inizio)</text><text x="95" y="196" fill="#111">minimo</text>
+<text x="285" y="22" text-anchor="middle" font-weight="bold" fill="#dc2626">ROSSA</text>
+<line x1="285" y1="35" x2="285" y2="195" stroke="#dc2626" stroke-width="3"/><rect x="270" y="70" width="30" height="80" fill="#dc2626"/>
+<text x="310" y="40" fill="#111">massimo</text><text x="310" y="74" fill="#111">apertura (inizio)</text>
+<text x="310" y="150" fill="#111">chiusura (fine)</text><text x="310" y="196" fill="#111">minimo</text>
+<text x="210" y="214" text-anchor="middle" fill="#555">ombra = linea sottile · corpo = rettangolo</text>
+</svg>'''
+    with open(os.path.join(OUT, "anatomia.svg"), "w") as f:
+        f.write(s)
+
+
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    for nome, (d, cs) in P.items():
+        for o, h, l, c in cs:
+            assert h >= max(o, c) and l <= min(o, c), nome
+        svg(nome, d, cs)
+    anatomia()
+    print(f"{len(P) + 1} disegni in {os.path.abspath(OUT)}")

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="150" viewBox="0 0 170 150">
+<rect width="170" height="150" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="93" y="6" width="54" height="138" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-dasharray="4 3"/>
+<g opacity="0.35"><line x1="27.0" y1="107.4" x2="27.0" y2="127.2" stroke="#16a34a" stroke-width="2"/><rect x="20.0" y="110.1" width="14" height="14.5" fill="#16a34a"/></g>
+<g opacity="0.35"><line x1="55.0" y1="89.3" x2="55.0" y2="109.2" stroke="#16a34a" stroke-width="2"/><rect x="48.0" y="92.0" width="14" height="14.5" fill="#16a34a"/></g>
+<g opacity="0.35"><line x1="83.0" y1="71.2" x2="83.0" y2="91.1" stroke="#16a34a" stroke-width="2"/><rect x="76.0" y="73.9" width="14" height="14.5" fill="#16a34a"/></g>
+<g opacity="1"><line x1="111.0" y1="48.6" x2="111.0" y2="68.0" stroke="#16a34a" stroke-width="2"/><rect x="104.0" y="49.9" width="14" height="16.8" fill="#16a34a"/></g>
+<g opacity="1"><line x1="139.0" y1="22.8" x2="139.0" y2="42.1" stroke="#16a34a" stroke-width="2"/><rect x="132.0" y="25.3" width="14" height="15.5" fill="#16a34a"/></g>
+</svg>

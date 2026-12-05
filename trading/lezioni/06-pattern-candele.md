@@ -11,6 +11,9 @@ e **solo con conferma**.
 
 ---
 
+> **Come leggere i disegni:** le candele **sbiadite** mostrano il trend di prima (discesa o salita),
+> il **riquadro blu** evidenzia il pattern. Verde = chiude sopra l'apertura, rossa = chiude sotto.
+
 ## Le 3 famiglie
 
 | Famiglia | Cosa dice | Per noi serve a… |
@@ -24,45 +27,45 @@ e **solo con conferma**.
 ## ⭐ Livello 1 – Da conoscere benissimo (usati nella strategia)
 
 ### Rialzisti: segnale di acquisto nella zona economica
-| Pattern (IT / EN) | Candele | Come riconoscerlo | Forza |
-|---|---|---|---|
-| **Martello** / Hammer | 1 | corpo piccolo in alto, ombra inferiore lunga ≥ 2× il corpo, dopo una discesa | ⭐⭐ |
-| **Martello invertito** / Inverted Hammer | 1 | corpo piccolo in basso, ombra **superiore** lunga, dopo una discesa. **Serve conferma** | ⭐ |
-| **Doji a libellula** / Dragonfly Doji | 1 | apertura = chiusura sul massimo, ombra inferiore lunga (una "T") | ⭐⭐ |
-| **Engulfing rialzista** / Bullish Engulfing | 2 | candela verde che ingloba **tutto** il corpo della rossa precedente | ⭐⭐⭐ |
-| **Piercing line** | 2 | rossa lunga, poi verde che apre **sotto** e chiude **sopra la metà** della rossa | ⭐⭐ |
-| **Harami rialzista** / Bullish Harami | 2 | rossa grande, poi piccola verde **dentro** il suo corpo (la discesa rallenta) | ⭐ |
-| **Fondo a pinzetta** / Tweezer Bottom | 2 | due candele con lo **stesso minimo**: supporto respinto due volte | ⭐⭐ |
-| **Morning star** (stella del mattino) | 3 | rossa lunga → piccola candela più in basso → verde lunga che chiude **oltre la metà** della prima | ⭐⭐⭐ |
-| **Morning star doji** | 3 | come sopra, ma la candela centrale è un doji | ⭐⭐⭐ |
-| **Tre interni rialzisti** / Three Inside Up | 3 | harami rialzista + terza verde che chiude sopra il massimo della prima | ⭐⭐⭐ |
-| **Tre esterni rialzisti** / Three Outside Up | 3 | engulfing rialzista + terza verde che chiude ancora più in alto | ⭐⭐⭐ |
+| Pattern (IT / EN) | Disegno | Candele | Come riconoscerlo | Forza |
+|---|---|---|---|---|
+| **Martello** / Hammer | ![martello](img/martello.svg) | 1 | corpo piccolo in alto, ombra inferiore lunga ≥ 2× il corpo, dopo una discesa | ⭐⭐ |
+| **Martello invertito** / Inverted Hammer | ![martello-invertito](img/martello-invertito.svg) | 1 | corpo piccolo in basso, ombra **superiore** lunga, dopo una discesa. **Serve conferma** | ⭐ |
+| **Doji a libellula** / Dragonfly Doji | ![doji-libellula](img/doji-libellula.svg) | 1 | apertura = chiusura sul massimo, ombra inferiore lunga (una "T") | ⭐⭐ |
+| **Engulfing rialzista** / Bullish Engulfing | ![engulfing-rialzista](img/engulfing-rialzista.svg) | 2 | candela verde che ingloba **tutto** il corpo della rossa precedente | ⭐⭐⭐ |
+| **Piercing line** | ![piercing-line](img/piercing-line.svg) | 2 | rossa lunga, poi verde che apre **sotto** e chiude **sopra la metà** della rossa | ⭐⭐ |
+| **Harami rialzista** / Bullish Harami | ![harami-rialzista](img/harami-rialzista.svg) | 2 | rossa grande, poi piccola verde **dentro** il suo corpo (la discesa rallenta) | ⭐ |
+| **Fondo a pinzetta** / Tweezer Bottom | ![fondo-pinzetta](img/fondo-pinzetta.svg) | 2 | due candele con lo **stesso minimo**: supporto respinto due volte | ⭐⭐ |
+| **Morning star** (stella del mattino) | ![morning-star](img/morning-star.svg) | 3 | rossa lunga → piccola candela più in basso → verde lunga che chiude **oltre la metà** della prima | ⭐⭐⭐ |
+| **Morning star doji** | ![morning-star-doji](img/morning-star-doji.svg) | 3 | come sopra, ma la candela centrale è un doji | ⭐⭐⭐ |
+| **Tre interni rialzisti** / Three Inside Up | ![tre-interni-rialzisti](img/tre-interni-rialzisti.svg) | 3 | harami rialzista + terza verde che chiude sopra il massimo della prima | ⭐⭐⭐ |
+| **Tre esterni rialzisti** / Three Outside Up | ![tre-esterni-rialzisti](img/tre-esterni-rialzisti.svg) | 3 | engulfing rialzista + terza verde che chiude ancora più in alto | ⭐⭐⭐ |
 
 ### Ribassisti: segnale di allarme nella zona cara (posizione aperta)
-| Pattern (IT / EN) | Candele | Come riconoscerlo | Forza |
-|---|---|---|---|
-| **Impiccato** / Hanging Man | 1 | **stessa forma del martello**, ma dopo una salita | ⭐ |
-| **Stella cadente** / Shooting Star | 1 | corpo piccolo in basso, ombra superiore lunga, dopo una salita | ⭐⭐ |
-| **Doji lapide** / Gravestone Doji | 1 | apertura = chiusura sul minimo, ombra superiore lunga (una "T" capovolta) | ⭐⭐ |
-| **Engulfing ribassista** / Bearish Engulfing | 2 | rossa che ingloba tutto il corpo della verde precedente | ⭐⭐⭐ |
-| **Copertura nuvolosa** / Dark Cloud Cover | 2 | verde lunga, poi rossa che apre **sopra il massimo** della verde e chiude **sotto la sua metà** | ⭐⭐ |
-| **Harami ribassista** | 2 | verde grande, poi piccola candela dentro il suo corpo | ⭐ |
-| **Massimo a pinzetta** / Tweezer Top | 2 | due candele con lo **stesso massimo** | ⭐⭐ |
-| **Stella della sera** / Evening Star (anche doji) | 3 | verde lunga → piccola più in alto → rossa lunga che chiude oltre la metà della prima | ⭐⭐⭐ |
-| **Tre corvi neri** / Three Black Crows | 3 | tre rosse lunghe di fila, chiusure sui minimi | ⭐⭐⭐ |
-| **Tre interni / esterni ribassisti** | 3 | specchio dei rialzisti | ⭐⭐⭐ |
-| **Advance Block** (le slide lo chiamano "tre soldati avanzanti") | 3 | tre verdi con corpi **sempre più piccoli**: la salita si stanca | ⭐ |
-| **Deliberazione** / Deliberation | 3 | due verdi lunghe + una piccola o doji: gli acquirenti esitano | ⭐ |
+| Pattern (IT / EN) | Disegno | Candele | Come riconoscerlo | Forza |
+|---|---|---|---|---|
+| **Impiccato** / Hanging Man | ![impiccato](img/impiccato.svg) | 1 | **stessa forma del martello**, ma dopo una salita | ⭐ |
+| **Stella cadente** / Shooting Star | ![stella-cadente](img/stella-cadente.svg) | 1 | corpo piccolo in basso, ombra superiore lunga, dopo una salita | ⭐⭐ |
+| **Doji lapide** / Gravestone Doji | ![doji-lapide](img/doji-lapide.svg) | 1 | apertura = chiusura sul minimo, ombra superiore lunga (una "T" capovolta) | ⭐⭐ |
+| **Engulfing ribassista** / Bearish Engulfing | ![engulfing-ribassista](img/engulfing-ribassista.svg) | 2 | rossa che ingloba tutto il corpo della verde precedente | ⭐⭐⭐ |
+| **Copertura nuvolosa** / Dark Cloud Cover | ![copertura-nuvolosa](img/copertura-nuvolosa.svg) | 2 | verde lunga, poi rossa che apre **sopra il massimo** della verde e chiude **sotto la sua metà** | ⭐⭐ |
+| **Harami ribassista** | ![harami-ribassista](img/harami-ribassista.svg) | 2 | verde grande, poi piccola candela dentro il suo corpo | ⭐ |
+| **Massimo a pinzetta** / Tweezer Top | ![massimo-pinzetta](img/massimo-pinzetta.svg) | 2 | due candele con lo **stesso massimo** | ⭐⭐ |
+| **Stella della sera** / Evening Star (anche doji) | ![stella-della-sera](img/stella-della-sera.svg) | 3 | verde lunga → piccola più in alto → rossa lunga che chiude oltre la metà della prima | ⭐⭐⭐ |
+| **Tre corvi neri** / Three Black Crows | ![tre-corvi-neri](img/tre-corvi-neri.svg) | 3 | tre rosse lunghe di fila, chiusure sui minimi | ⭐⭐⭐ |
+| **Tre interni / esterni ribassisti** | ![tre-interni-ribassisti](img/tre-interni-ribassisti.svg) ![tre-esterni-ribassisti](img/tre-esterni-ribassisti.svg) | 3 | specchio dei rialzisti | ⭐⭐⭐ |
+| **Advance Block** (le slide lo chiamano "tre soldati avanzanti") | ![advance-block](img/advance-block.svg) | 3 | tre verdi con corpi **sempre più piccoli**: la salita si stanca | ⭐ |
+| **Deliberazione** / Deliberation | ![deliberazione](img/deliberazione.svg) | 3 | due verdi lunghe + una piccola o doji: gli acquirenti esitano | ⭐ |
 
 ### Continuazione rialzista: il trend continua, tengo la posizione
-| Pattern | Come riconoscerlo |
-|---|---|
-| **Tre metodi ascendenti** / Rising Three Methods | verde lunga, 3 piccole rosse dentro il suo range, verde lunga che chiude più in alto |
-| **Mat Hold** (mantenimento) | simile, la quinta candela chiude sopra il massimo della prima: ancora più forte |
-| **Finestra rialzista** / Rising Window | **gap** tra due candele verdi: il gap spesso fa da supporto |
-| **Gap Tasuki rialzista** | gap al rialzo, poi una rossa che lo chiude solo in parte |
-| **Marubozu bianco** | verde senza ombre: apre sul minimo, chiude sul massimo |
-| **Tre soldati bianchi** / Three White Soldiers | tre verdi lunghe di fila con chiusure vicino ai massimi |
+| Pattern | Disegno | Come riconoscerlo |
+|---|---|---|
+| **Tre metodi ascendenti** / Rising Three Methods | ![tre-metodi-ascendenti](img/tre-metodi-ascendenti.svg) | verde lunga, 3 piccole rosse dentro il suo range, verde lunga che chiude più in alto |
+| **Mat Hold** (mantenimento) | ![mat-hold](img/mat-hold.svg) | simile, la quinta candela chiude sopra il massimo della prima: ancora più forte |
+| **Finestra rialzista** / Rising Window | ![finestra-rialzista](img/finestra-rialzista.svg) | **gap** tra due candele verdi: il gap spesso fa da supporto |
+| **Gap Tasuki rialzista** | ![gap-tasuki-rialzista](img/gap-tasuki-rialzista.svg) | gap al rialzo, poi una rossa che lo chiude solo in parte |
+| **Marubozu bianco** | ![marubozu-bianco](img/marubozu-bianco.svg) | verde senza ombre: apre sul minimo, chiude sul massimo |
+| **Tre soldati bianchi** / Three White Soldiers | ![tre-soldati-bianchi](img/tre-soldati-bianchi.svg) | tre verdi lunghe di fila con chiusure vicino ai massimi |
 
 ---
 
