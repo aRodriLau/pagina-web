@@ -20,7 +20,13 @@
      → **vendi e incassi il guadagno**, oppure, se vuoi provare a restare, **alzi lo stop sotto il minimo della candela rossa**.
      Il libro: "l'investitore disciplinato vende quando ha raggiunto l'obiettivo".
 4. Cosa ti dice una finestra rialzista (gap) mentre sei dentro un'operazione?
-   →
+   → *Risposta:* "aspetto il segnale"
+   → *Correzione:* ⚠️ incompleta. La finestra rialzista **è già il segnale**: è un pattern di **continuazione**
+     → forte pressione di acquisto, la salita **probabilmente continua** → **tengo la posizione** (non vendo per paura).
+     Bonus: il gap spesso fa da **supporto** → posso **alzare lo stop** poco sotto il gap.
+     Non è un segnale per **comprare di più**: il prezzo è lontano dalla zona economica.
+
+## Domande completate ✅ (4/4)
 
 ## Esercizi su uCharts
 - [ ] Disegnare a mano i 6 pattern rialzisti ⭐⭐⭐/⭐⭐ e i loro "specchi" ribassisti
