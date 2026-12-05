@@ -8,7 +8,11 @@
      - **impiccato** → compare in **alto**, **dopo una salita** (zona cara) → *annuncia* una possibile discesa
      Dire "il martello è nella zona rialzista" può confondere: il martello sta dove il prezzo **è sceso**.
 2. Perché un engulfing rialzista a metà canale non è un segnale di acquisto per noi?
-   →
+   → *Risposta:* "invece secondo me è un buon segnale perché copre completamente la candela precedente"
+   → *Correzione:* ❌ La **forma** è forte (⭐⭐⭐), ma il **posto** è sbagliato:
+     - regola 2: si compra solo nella **zona economica** (linea inferiore / PM100), non a metà;
+     - a metà canale l'obiettivo (linea superiore) è **vicino** → recompensa/riesgo troppo basso (es. 10 / 8 = 1,25 : 1, sotto il minimo 2 : 1);
+     - "forma giusta nel posto sbagliato" = niente acquisto. Si aspetta che il prezzo torni nella zona economica.
 3. Hai un'azione in guadagno vicino alla parte alta del canale e compare una stella della sera. Cosa fai?
    →
 4. Cosa ti dice una finestra rialzista (gap) mentre sei dentro un'operazione?
