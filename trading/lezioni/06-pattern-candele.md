@@ -11,6 +11,10 @@ e **solo con conferma**.
 
 ---
 
+> **Cosa vogliono dire le stelle (Forza):** è un **confronto tra pattern**, non una probabilità.
+> ⭐ debole (serve molta conferma) · ⭐⭐ medio · ⭐⭐⭐ tra i più affidabili. Nessun pattern da solo
+> "fa salire" il prezzo: diventa un segnale solo nella **zona giusta** e **con la conferma**.
+>
 > **Come leggere i disegni:** le candele **sbiadite** mostrano il trend di prima (discesa o salita),
 > il **riquadro blu** evidenzia il pattern. Verde = chiude sopra l'apertura, rossa = chiude sotto.
 
