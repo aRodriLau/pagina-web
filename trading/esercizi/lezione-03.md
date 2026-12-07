@@ -56,3 +56,10 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
 - **Cosa mostra:** dopo il tocco della 🟢 PM 100 (24-25 nov) il prezzo **non ha mai rotto il tetto** → secondo la entrada perfecta non si entrava. Conferma perché il caso C è andato male.
 - **Bonus domanda 4:** la 🟡 PM 20 passa sotto la 🔴 PM 40 intorno al **19-20 novembre**; oggi sta per passare sotto la 🟢 PM 100.
 - **Oggi (7 dic):** il prezzo è sul **pavimento del canale ribassista** e appena sopra la 🟣 PM 200. Da guardare: tiene la PM 200 o la rompe? Per entrare servirebbe prima la rottura del tetto.
+
+## Confusione da chiarire: MACD ≠ incrocio PM 100 / PM 200
+- **Tua idea:** "il MACD è l'incrocio di PM 200 e PM 100; il 13-14 set si mettono in ordine, prima la PM 100 era sotto = segnale che potrebbe scendere".
+- **Correzione:**
+  - ✅ L'osservazione sulle medie è giusta: verso il 14 set la 🟢 PM 100 passa sopra la 🟣 PM 200 → ordine completo. Prima, con la 100 sotto la 200, la tendenza era meno solida.
+  - ❌ Ma quello è un **incrocio di medie mobili sul grafico del prezzo**, non il MACD.
+  - Il **MACD è un indicatore a parte**: si aggiunge dal menu indicatori e compare in un **riquadro separato sotto il grafico**, con una linea blu, una arancione e delle barrette. Negli screenshot finora **non c'è ancora**.
