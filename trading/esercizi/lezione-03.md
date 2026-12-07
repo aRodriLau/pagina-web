@@ -22,3 +22,12 @@ Si guarda il **passato** del grafico, come se fosse oggi, coprendo con la mano q
 | MSFT | fine giugno 2026 (minimo) | — | — | 🚫 non valida | — | Prezzo **sotto la PM 200** → la strategia non compra |
 
 Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), almeno 1 finita male.
+
+## Domanda 3 · Perché il caso di fine novembre è andato male?
+- **Risposta:** "perché si avvicina alla PM 200".
+- **Correzione:** 🟡 È una **conseguenza**: lo vedi solo dopo. I segnali che c'erano **prima** di entrare:
+  1. **Massimi decrescenti** da inizio novembre (picco ≈ 3 nov, poi massimi sempre più bassi) → mini tendenza ribassista.
+  2. Il prezzo aveva già **rotto la 🟡 PM 20 e la 🔴 PM 40** prima di arrivare sulla 🟢 PM 100.
+  3. La 🟡 stava **girando verso il basso** verso la 🔴 → medie non più in ordine.
+- **Regola imparata:** se arriva alla zona economica con massimi decrescenti e medie veloci rotte, il rimbalzo è debole. Si aspetta che rompa la **linea ribassista** (anche sul grafico orario) prima di entrare.
+- **E se fossi entrato?** Lo stop sotto il minimo del martello ti avrebbe fatto uscire a inizio dicembre con una perdita piccola (1%). Per questo lo stop è obbligatorio.
