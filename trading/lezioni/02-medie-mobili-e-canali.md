@@ -25,6 +25,8 @@ Sul grafico è una linea morbida che "segue" il prezzo.
 
 *Medie in ordine = forza, si cercano acquisti quando il prezzo torna verso le medie. Medie rovesciate = debolezza, niente acquisti. Se il prezzo è molto lontano sopra le medie non si vende: si aspetta che torni verso di loro.*
 
+> ⚠️ **Medie in ordine NON vuol dire "compro subito" né "so che salirà".** È il **semaforo verde**: dice che *finora* il titolo è salito e che *posso cercare* un acquisto. Per comprare servono anche: zona economica, pattern rialzista, candela verde di conferma, stop e rapporto rischio/rendimento ≥ 2:1 (vedi [strategia](../strategia.md)).
+
 **Cosa guardare:**
 - Prezzo **sopra** tutte le medie, medie in ordine 20 > 40 > 100 > 200 e inclinate in su = tendenza rialzista sana.
 - Quando il prezzo scende **verso** una media e rimbalza, quella media fa da **supporto**.
