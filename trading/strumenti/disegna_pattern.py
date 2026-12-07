@@ -293,3 +293,56 @@ def medie_ordine():
 
 
 medie_ordine()
+
+
+def macd_disegno():
+    """Prezzo sopra, MACD sotto: linea MACD, linea di segnale, istogramma, incroci segnati."""
+    import math
+    W, H = 640, 420
+    N = 160
+    serie = [100 + 0.12 * i + 6 * math.sin(i / 9) + 2 * math.sin(i / 3.3) for i in range(N)]
+    def ema(v, n):
+        k, out = 2 / (n + 1), [v[0]]
+        for a in v[1:]:
+            out.append(a * k + out[-1] * (1 - k))
+        return out
+    m = [a - b for a, b in zip(ema(serie, 12), ema(serie, 26))]
+    sig = ema(m, 9)
+    s0 = 40   # salto l'avvio
+    vis = range(s0, N)
+    x = lambda i: 20 + (i - s0) * (560 / (N - s0))
+    plo, phi = min(serie[s0:]) - 1, max(serie[s0:]) + 1
+    yp = lambda v: 40 + (phi - v) / (phi - plo) * 150
+    mm = max(abs(v) for v in m[s0:] + sig[s0:]) * 1.1
+    ym = lambda v: 290 - v / mm * 60
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>',
+         '<text x="20" y="26" font-weight="bold" font-size="14" fill="#111">PREZZO</text>',
+         '<text x="20" y="222" font-weight="bold" font-size="14" fill="#111">MACD (12, 26, 9) – riquadro sotto il grafico</text>',
+         f'<line x1="20" y1="{ym(0)}" x2="580" y2="{ym(0)}" stroke="#9ca3af" stroke-dasharray="4 3"/>',
+         f'<text x="584" y="{ym(0)+4}" fill="#6b7280" font-size="11">zero</text>']
+    p.append('<polyline points="' + " ".join(f"{x(i):.1f},{yp(serie[i]):.1f}" for i in vis) + '" fill="none" stroke="#111" stroke-width="1.8"/>')
+    for i in vis:   # istogramma
+        h = m[i] - sig[i]
+        col = "#86efac" if h >= 0 else "#fca5a5"
+        p.append(f'<rect x="{x(i)-1.5:.1f}" y="{min(ym(h), ym(0)):.1f}" width="3" height="{abs(ym(h)-ym(0)):.1f}" fill="{col}"/>')
+    p.append('<polyline points="' + " ".join(f"{x(i):.1f},{ym(m[i]):.1f}" for i in vis) + '" fill="none" stroke="#2563eb" stroke-width="2.2"/>')
+    p.append('<polyline points="' + " ".join(f"{x(i):.1f},{ym(sig[i]):.1f}" for i in vis) + '" fill="none" stroke="#f97316" stroke-width="2.2"/>')
+    for i in range(s0 + 1, N):
+        su = m[i - 1] < sig[i - 1] and m[i] >= sig[i]
+        giu = m[i - 1] > sig[i - 1] and m[i] <= sig[i]
+        if su or giu:
+            col = "#16a34a" if su else "#dc2626"
+            p.append(f'<line x1="{x(i):.1f}" y1="40" x2="{x(i):.1f}" y2="{ym(0)+62}" stroke="{col}" stroke-dasharray="3 3" opacity="0.6"/>')
+            p.append(f'<circle cx="{x(i):.1f}" cy="{ym(m[i]):.1f}" r="6" fill="none" stroke="{col}" stroke-width="2.5"/>')
+            p.append(f'<text x="{x(i):.1f}" y="{ym(0)+76 if su else 202}" text-anchor="middle" fill="{col}" font-weight="bold" font-size="16">{"▲" if su else "▼"}</text>')
+    p.append('<text x="20" y="396" fill="#2563eb" font-weight="bold">━ linea MACD (veloce)</text>'
+             '<text x="175" y="396" fill="#f97316" font-weight="bold">━ linea di segnale (lenta)</text>'
+             '<text x="20" y="413" fill="#16a34a" font-weight="bold">▲ incrocio su = spinta in su</text>'
+             '<text x="345" y="396" fill="#dc2626" font-weight="bold">▼ incrocio giù = spinta in giù</text>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "macd.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+macd_disegno()

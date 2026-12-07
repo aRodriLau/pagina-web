@@ -17,6 +17,16 @@ Due linee sotto il grafico (impostazione **12, 26, 9**):
 - **incrocio verso il basso** → la spinta cala.
 Da solo sbaglia spesso: è una **conferma**, non un segnale.
 
+![Prezzo e MACD con incroci](img/macd.svg)
+
+**In parole semplici:** il MACD misura la **spinta** del prezzo (come l'acceleratore di un'auto), non dove si trova.
+- **Linea blu (MACD)** = differenza tra due medie veloci (12 e 26 giorni). Sale quando il prezzo accelera verso l'alto.
+- **Linea arancione (segnale)** = la media di 9 giorni della blu, quindi più lenta.
+- **Barrette** = distanza tra blu e arancione (verdi sopra lo zero, rosse sotto).
+- **Blu incrocia sopra l'arancione ▲** = la spinta torna verso l'alto. Se succede **sotto lo zero** è ancora meglio: la discesa si sta esaurendo.
+- Nota nel disegno: l'incrocio arriva **qualche giorno dopo** il minimo del prezzo. Il MACD è sempre un po' in ritardo, per questo **conferma** e non anticipa.
+- Su uCharts: menu indicatori → **MACD**, impostazione **12, 26, 9**.
+
 ## La linea ribassista oraria
 Durante la discesa verso la zona economica, sul grafico **a 1 ora** i massimi sono sempre più bassi.
 Unisci quei massimi con una linea: quando il prezzo la **rompe verso l'alto**, la discesa è finita.
