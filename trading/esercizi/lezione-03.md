@@ -17,7 +17,8 @@ Si guarda il **passato** del grafico, come se fosse oggi, coprendo con la mano q
 ## Tabella
 | Titolo | Data martello | Data candela verde | MACD conferma? | Esito (✅ alto canale / ❌ stop / ⏱️ tempo) | Giorni | Perché è andata così |
 |---|---|---|---|---|---|---|
-| MSFT | | | | | | |
-| MSFT | | | | | | |
+| MSFT | metà settembre 2026 (da confermare col dito) | | da guardare | ✅ probabile: sale fino a metà ottobre | ≈ 15-20 | Rimbalzo sulla 🟡 PM 20, medie in ordine, sopra PM 200 |
+| MSFT | fine novembre 2026 (tocco PM 100) | | da guardare | ❌ rompe sotto la PM 100 a inizio dicembre | pochi | Da capire: medie che si stavano girando? massimi decrescenti da novembre? |
+| MSFT | fine giugno 2026 (minimo) | — | — | 🚫 non valida | — | Prezzo **sotto la PM 200** → la strategia non compra |
 
 Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), almeno 1 finita male.

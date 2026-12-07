@@ -26,3 +26,12 @@ Medie: 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200
 - **Lezione imparata:** su 2 anni MSFT **non** forma un canale rialzista ma un **canale laterale** (minimi e massimi alla stessa altezza). Il canale rialzista c'è solo nei tratti di salita (es. dal minimo ② a oggi).
 - **Medie:** la PM 200 (viola) è stata rotta due volte e in entrambi i casi è seguita una discesa: lì niente acquisti. Oggi le medie sono in ordine (🟡 > 🔴 > 🟢 > 🟣).
 - **Zona oggi:** vicino al soffitto = **zona cara** del canale laterale → non si compra. Si aspetta un ritorno verso 🔴 PM 40 / 🟢 PM 100, oppure una rottura chiara sopra i massimi.
+
+## ⚠️ Correzione (7 dic 2026) · screenshot con le date (giu–dic 2026)
+Nel grafico a 2 anni (senza date) avevo letto la parte destra come "vicino ai massimi, zona cara".
+Lo screenshot con le date mostra invece che **da inizio novembre MSFT è sceso molto**:
+- a fine novembre ha toccato la 🟢 PM 100, a inizio dicembre l'ha **rotta** verso il basso;
+- oggi (7 dic) è **sotto** 🟡 20, 🔴 40 e 🟢 100, e **appena sopra** la 🟣 PM 200;
+- la 🟡 PM 20 sta passando **sotto** la 🔴 PM 40 → le medie **non sono più in ordine**.
+**Quindi oggi: né zona cara né momento di comprare.** Se chiude nettamente sotto la PM 200 → niente acquisti su MSFT.
+Lezione: **guardare sempre le date** e l'ultima candela ingrandita prima di dire in che zona siamo.
