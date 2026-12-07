@@ -36,3 +36,4 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
 | # | Domanda | Tua risposta | Correzione |
 |---|---|---|---|
 | 1 | Qual è l'unico segnale obbligatorio dopo il martello? | Una vela verde per avere un segnale forte di compra | ✅ Giusto: la **candela verde di conferma** il giorno dopo. Meglio se chiude **sopra il corpo del martello**. È obbligatoria ma non basta da sola: servono anche zona economica, tendenza e almeno una conferma extra (MACD o grafico orario). |
+| 2 | Cos'è una linea ribassista oraria e perché aiuta? | La linea che unisce i massimi, ci fa da tetto | 🟡 Giusta la prima metà. Manca il **perché aiuta**: quando il prezzo **rompe il tetto verso l'alto**, la discesa è finita → è il momento preciso per entrare. Si usa il grafico **a 1 ora** perché mostra la rottura **prima** del giornaliero (per il libro è il "dato più esatto"). |
