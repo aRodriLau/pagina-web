@@ -45,6 +45,12 @@ Sul grafico è una linea morbida che "segue" il prezzo.
 **Il canale si rompe** quando il prezzo chiude nettamente sotto la linea inferiore **e** sotto la MA 100:
 la tendenza può essere cambiata → si esce.
 
+![Falsa rottura e rottura vera del canale](img/canale-rotto.svg)
+
+- Conta la **chiusura** della candela, non l'ombra: un'ombra che buca la linea e poi il prezzo chiude sopra è una **falsa rottura**.
+- **Nettamente** = non di pochi centesimi: corpo della candela tutto sotto, meglio se per 2-3 giorni di fila.
+- Se il prezzo arriva fino al tuo **stop**, sei già fuori comunque: lo stop è la rete di sicurezza.
+
 ## 3. Ogni azienda ha il suo carattere
 Il libro ha osservato che l'**SPY** rispetta la MA 100. Non è detto che valga per tutti:
 un titolo più nervoso (Nvidia) può rimbalzare sulla 40, uno più lento (Microsoft) sulla 100 o sulla 200.

@@ -208,3 +208,41 @@ def medie():
 
 canale()
 medie()
+
+
+def canale_rotto():
+    """Confronto: falsa rottura (solo ombra sotto) vs rottura vera (chiusura sotto linea e PM100)."""
+    W, H = 640, 270
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+    def pannello(ox, titolo, col_t, candele, nota):
+        # linea inferiore del canale (verde scuro) e PM100 (verde chiaro) quasi coincidenti
+        lin = lambda x: 170 - (x - ox) * 0.12
+        p.append(f'<text x="{ox+150}" y="28" text-anchor="middle" fill="{col_t}" font-weight="bold" font-size="14">{titolo}</text>')
+        p.append(f'<line x1="{ox+10}" y1="{lin(ox+10):.1f}" x2="{ox+290}" y2="{lin(ox+290):.1f}" stroke="#15803d" stroke-width="2.5"/>')
+        p.append(f'<line x1="{ox+10}" y1="{lin(ox+10)+6:.1f}" x2="{ox+290}" y2="{lin(ox+290)+6:.1f}" stroke="#16a34a" stroke-width="3" opacity="0.5"/>')
+        for k, (o, c, h, l) in enumerate(candele):
+            cx = ox + 30 + k * 24
+            b = lin(cx)
+            col = "#16a34a" if c < o else "#dc2626"   # y cresce verso il basso
+            top, bot = min(o, c), max(o, c)
+            p.append(f'<line x1="{cx}" y1="{b+h:.1f}" x2="{cx}" y2="{b+l:.1f}" stroke="{col}" stroke-width="1.5"/>'
+                     f'<rect x="{cx-5}" y="{b+top:.1f}" width="10" height="{max(bot-top,1.5):.1f}" fill="{col}"/>')
+        for i, riga in enumerate(nota):
+            p.append(f'<text x="{ox+150}" y="{220+i*16}" text-anchor="middle" fill="#333">{riga}</text>')
+    # offset verticali rispetto alla linea: negativo = sopra
+    falsa = [(-60,-45,-65,-40),(-45,-30,-50,-25),(-30,-15,-35,-10),(-15,-5,-20,22),(-5,-25,-8,-30+0),(-25,-40,-20,-45),(-40,-55,-35,-60),(-55,-70,-50,-75),(-70,-80,-65,-85),(-80,-95,-75,-100),(-95,-105,-90,-110)]
+    falsa = [(o,c,max(o,c)+3 if k!=3 else 22,min(o,c)-3) for k,(o,c,h,l) in enumerate(falsa)]
+    vera = [(-60,-45),(-45,-30),(-30,-15),(-15,-3),(-3,20),(20,32),(32,25),(25,40),(40,50),(50,46),(46,58)]
+    vera = [(o,c,max(o,c)+3,min(o,c)-3) for o,c in vera]
+    pannello(10, "Falsa rottura: NON è rotto", "#15803d", falsa,
+             ["L'ombra scende sotto, ma la candela", "CHIUDE sopra la linea → il canale tiene"])
+    pannello(330, "Rottura vera: canale ROTTO → esco", "#b91c1c", vera,
+             ["Più candele CHIUDONO nettamente sotto", "la linea E sotto la PM 100 → si esce"])
+    p.append(f'<line x1="320" y1="40" x2="320" y2="250" stroke="#e5e7eb"/>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "canale-rotto.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+canale_rotto()

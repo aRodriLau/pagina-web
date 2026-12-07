@@ -17,7 +17,7 @@ Medie: 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200
 |---|---|---|---|
 | 1 | Cosa significa che le medie sono "in ordine"? | Dall'alto: PM 20, poi giù fino alla PM 200. In teoria segnale per vendere perché il prezzo potrebbe scendere. | ⚠️ L'ordine è giusto, il significato no: medie in ordine (20 > 40 > 100 > 200, tutte in salita) = **tendenza rialzista sana** → si cercano **acquisti** sui ritorni verso le medie. Il segnale negativo è l'ordine **rovesciato** (200 in alto, 20 in basso) = tendenza ribassista → niente acquisti. |
 | 2 | Perché è meglio comprare quando linea del canale e PM 100 coincidono? | Perché tocca il pavimento e potrebbe esserci un rialzo. | 🟡 Mezza giusta. Mancano due punti: (a) **due pavimenti nello stesso punto** = supporto più forte; (b) lo **stop va subito sotto**, quindi rischio piccolo e rapporto rischio/rendimento migliore. E il rialzo **non è sicuro**: serve la candela verde di conferma. |
-| 3 | Quando consideri rotto un canale? | | |
+| 3 | Quando consideri rotto un canale? | Non lo sapevo | 📖 Spiegato: quando il prezzo **chiude** nettamente sotto la linea inferiore **e** sotto la PM 100 (meglio 2-3 giorni). Un'ombra che buca e poi chiude sopra = falsa rottura. Da ripassare. |
 
 ## Primo tentativo (7 dic 2026) · MSFT, giornaliero, 2 anni
 - **Linea inferiore:** ✅ corretta, unisce i due minimi (① e ②), quasi orizzontale.
