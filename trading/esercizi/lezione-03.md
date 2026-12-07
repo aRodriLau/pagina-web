@@ -40,3 +40,12 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
 | 3 | Il MACD incrocia verso l'alto ma il prezzo è sotto la PM 200: compri? | No: i compratori provano a prendere il controllo ma siamo ancora sotto, non è momento né di comprare né di vendere, bisogna aspettare | ✅ Giusto. Sotto la PM 200 la tendenza grande è ribassista → **niente acquisti**. Il MACD è solo una **conferma**: non può mai sostituire la regola principale. Si aspetta che il prezzo torni sopra la PM 200 e che le medie si rimettano in ordine. |
 
 **Domande di verifica: 3/3 ✅** (la 2 con un'aggiunta)
+
+## Caso B · settembre 2026, visto da vicino (screenshot 10 ago – 21 set)
+- **Tua analisi:** vincente perché le medie si sono rimesse in ordine, poi ha superato la PM 20 con una candela verde.
+- **Correzione:** ✅ Giusto. Dettagli:
+  - verso **metà settembre** la 🟢 PM 100 passa **sopra** la 🟣 PM 200 → ordine completo 🟡 > 🔴 > 🟢 > 🟣;
+  - da fine agosto il prezzo va **di lato appoggiato alla 🟡 PM 20**: candele piccole, nessuna discesa forte (diverso da novembre);
+  - **≈ 14 set**: candela verde grande che chiude sopra la gialla; **≈ 16 set**: candela con ombra lunga sotto (simile a martello); **≈ 21 set**: verde che richiude sopra la gialla → possibile ingresso.
+  - Onestà: non è un martello + verde "da libro" perfetto, è più un **rimbalzo sulla PM 20** in un trend sano. Va bene lo stesso come esempio, ma lo segniamo così.
+- **Manca ancora:** il MACD in quei giorni (aggiungere l'indicatore).
