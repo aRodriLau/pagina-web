@@ -3,7 +3,7 @@
 Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
 Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
 
-> 📍 **SEI QUI → Passo 6: Lezione 2 (medie e canali)** · resta aperto l'esercizio uCharts della Lezione 6
+> 📍 **SEI QUI → Passo 7: Lezione 3 (entrada perfecta)** · domande ✅ · manca: MACD su MSFT + linea ribassista di novembre · poi Passo 8: Lezione 4 (rischio)
 
 ---
 
@@ -17,10 +17,10 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
 - [ ] **Passo 5** – 📖 [Lezione 1: candele e tendenza](lezioni/01-candele-e-tendenza.md) ✅ completata
   - Esercizio: su uCharts trovare 3 martelli e 3 impiccati nel grafico di Microsoft → [foglio esercizio](esercizi/lezione-01.md)
   - 📖 Poi: [Lezione 6: i pattern delle candele](lezioni/06-pattern-candele.md) (livello 1) · domande ✅ · esercizio su uCharts ⏳
-- [ ] **Passo 6** – 📖 [Lezione 2: medie mobili e canali](lezioni/02-medie-mobili-e-canali.md)
-  - Esercizio: tracciare il canale di Microsoft e trovare quale media rispetta di più
+- [x] **Passo 6** – 📖 [Lezione 2: medie mobili e canali](lezioni/02-medie-mobili-e-canali.md) ✅ completata
+  - Esercizio: tracciare il canale di Microsoft e trovare quale media rispetta di più → [foglio esercizio](esercizi/lezione-02.md) ✅
 - [ ] **Passo 7** – 📖 [Lezione 3: la entrada perfecta](lezioni/03-entrada-perfecta.md)
-  - Esercizio: trovare nel passato 2 entrate perfette (una vinta, una persa) per ognuna delle 5 aziende
+  - Esercizio: trovare nel passato 2 entrate perfette (una vinta, una persa) per ognuna delle 5 aziende → [foglio esercizio](esercizi/lezione-03.md) · MSFT avviato (set ✅ / nov ❌) · domande 3/3 ✅
 - [ ] **Passo 8** – 📖 [Lezione 4: gestione del rischio](lezioni/04-gestione-del-rischio.md)
   - Esercizio: calcolare quote e R/R per i 10 esempi del passo 7 con `position-sizer`
 - [ ] **Passo 9** – 📖 [Lezione 5: capire un'azienda](lezioni/05-capire-un-azienda.md)
