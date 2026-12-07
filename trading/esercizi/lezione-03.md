@@ -49,3 +49,10 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
   - **≈ 14 set**: candela verde grande che chiude sopra la gialla; **≈ 16 set**: candela con ombra lunga sotto (simile a martello); **≈ 21 set**: verde che richiude sopra la gialla → possibile ingresso.
   - Onestà: non è un martello + verde "da libro" perfetto, è più un **rimbalzo sulla PM 20** in un trend sano. Va bene lo stesso come esempio, ma lo segniamo così.
 - **Manca ancora:** il MACD in quei giorni (aggiungere l'indicatore).
+
+## Linea ribassista di novembre (screenshot 9 nov – 7 dic 2026)
+- **Tuo lavoro:** linea superiore sui massimi + parallela sotto → **canale ribassista**. Dubbio: "trovo solo il massimo del 19, non un altro".
+- **Correzione:** ✅ La linea è giusta. I due massimi sono già toccati: **≈ 10 novembre** e **≈ 19 novembre** (il picco del 3 nov è fuori dallo schermo, a sinistra). I massimi successivi (≈ 23 e 30 nov) restano **sotto** la linea → altri massimi decrescenti.
+- **Cosa mostra:** dopo il tocco della 🟢 PM 100 (24-25 nov) il prezzo **non ha mai rotto il tetto** → secondo la entrada perfecta non si entrava. Conferma perché il caso C è andato male.
+- **Bonus domanda 4:** la 🟡 PM 20 passa sotto la 🔴 PM 40 intorno al **19-20 novembre**; oggi sta per passare sotto la 🟢 PM 100.
+- **Oggi (7 dic):** il prezzo è sul **pavimento del canale ribassista** e appena sopra la 🟣 PM 200. Da guardare: tiene la PM 200 o la rompe? Per entrare servirebbe prima la rottura del tetto.
