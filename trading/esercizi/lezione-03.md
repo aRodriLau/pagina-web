@@ -31,3 +31,8 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
   3. La 🟡 stava **girando verso il basso** verso la 🔴 → medie non più in ordine.
 - **Regola imparata:** se arriva alla zona economica con massimi decrescenti e medie veloci rotte, il rimbalzo è debole. Si aspetta che rompa la **linea ribassista** (anche sul grafico orario) prima di entrare.
 - **E se fossi entrato?** Lo stop sotto il minimo del martello ti avrebbe fatto uscire a inizio dicembre con una perdita piccola (1%). Per questo lo stop è obbligatorio.
+
+## Domande di verifica
+| # | Domanda | Tua risposta | Correzione |
+|---|---|---|---|
+| 1 | Qual è l'unico segnale obbligatorio dopo il martello? | Una vela verde per avere un segnale forte di compra | ✅ Giusto: la **candela verde di conferma** il giorno dopo. Meglio se chiude **sopra il corpo del martello**. È obbligatoria ma non basta da sola: servono anche zona economica, tendenza e almeno una conferma extra (MACD o grafico orario). |
