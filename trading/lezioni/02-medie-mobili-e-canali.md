@@ -50,6 +50,10 @@ Sul grafico è una linea morbida che "segue" il prezzo.
 | **Metà canale** | in mezzo | si aspetta |
 | **Zona cara** | vicino alla linea superiore | si vende (obiettivo) |
 
+> 💡 **La zona economica NON si misura rispetto al prezzo di ieri** o a quello di qualche giorno fa, ma rispetto al **canale**.
+> Esempio: linea inferiore a 400 €, linea superiore a 440 € → zona economica ≈ 400–410 € (il quarto più basso), zona cara ≈ 430–440 €.
+> Se ieri era a 438 € e oggi a 434 €, il prezzo è sceso **ma è ancora in zona cara**.
+
 **Il canale si rompe** quando il prezzo chiude nettamente sotto la linea inferiore **e** sotto la MA 100:
 la tendenza può essere cambiata → si esce.
 
