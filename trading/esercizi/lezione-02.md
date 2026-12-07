@@ -18,3 +18,11 @@ Medie: 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200
 | 1 | Cosa significa che le medie sono "in ordine"? | | |
 | 2 | Perché è meglio comprare quando linea del canale e PM 100 coincidono? | | |
 | 3 | Quando consideri rotto un canale? | | |
+
+## Primo tentativo (7 dic 2026) · MSFT, giornaliero, 2 anni
+- **Linea inferiore:** ✅ corretta, unisce i due minimi (① e ②), quasi orizzontale.
+- **Linea superiore:** ❌ partiva da un punto a caso e saliva nel vuoto. La linea superiore deve **toccare candele vere** (i massimi) ed essere **parallela** a quella inferiore.
+- **Correzione:** i massimi A, B e C (oggi) stanno quasi alla stessa altezza → la linea superiore è quasi orizzontale.
+- **Lezione imparata:** su 2 anni MSFT **non** forma un canale rialzista ma un **canale laterale** (minimi e massimi alla stessa altezza). Il canale rialzista c'è solo nei tratti di salita (es. dal minimo ② a oggi).
+- **Medie:** la PM 200 (viola) è stata rotta due volte e in entrambi i casi è seguita una discesa: lì niente acquisti. Oggi le medie sono in ordine (🟡 > 🔴 > 🟢 > 🟣).
+- **Zona oggi:** vicino al soffitto = **zona cara** del canale laterale → non si compra. Si aspetta un ritorno verso 🔴 PM 40 / 🟢 PM 100, oppure una rottura chiara sopra i massimi.
