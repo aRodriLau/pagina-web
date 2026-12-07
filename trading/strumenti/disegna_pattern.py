@@ -122,3 +122,89 @@ if __name__ == "__main__":
         svg(nome, d, cs)
     anatomia()
     print(f"{len(P) + 1} disegni in {os.path.abspath(OUT)}")
+
+
+def canale():
+    """Canale rialzista didattico: linee, zone economica/cara, minimi e massimi numerati."""
+    import math
+    W, H = 640, 300
+    n = 40
+    x = lambda i: 40 + i * 14
+    base = lambda i: 40 + i * 0.9          # linea inferiore (in "prezzo")
+    larg = 18
+    lo_v, hi_v = 30, base(n) + larg + 8
+    y = lambda v: 20 + (hi_v - v) / (hi_v - lo_v) * (H - 60)
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+    x0, x1 = x(0) - 10, x(n - 1) + 10
+    i0, i1 = -10 / 14, (n - 1) + 10 / 14
+    # zone
+    p.append(f'<polygon points="{x0},{y(base(i0)):.1f} {x1},{y(base(i1)):.1f} {x1},{y(base(i1)+5):.1f} {x0},{y(base(i0)+5):.1f}" fill="#dcfce7"/>')
+    p.append(f'<polygon points="{x0},{y(base(i0)+larg-5):.1f} {x1},{y(base(i1)+larg-5):.1f} {x1},{y(base(i1)+larg):.1f} {x0},{y(base(i0)+larg):.1f}" fill="#fee2e2"/>')
+    # candele: onda dentro il canale
+    prev = base(0) + 3
+    minimi, massimi = [], []
+    for i in range(n):
+        f = (math.sin(i / 40 * 2 * math.pi * 3 - math.pi / 2) + 1) / 2   # 0..1, 3 onde
+        c = base(i) + 2 + f * (larg - 4)
+        o = prev
+        h, l = max(o, c) + 0.8, min(o, c) - 0.8
+        col = "#16a34a" if c >= o else "#dc2626"
+        top, bot = y(max(o, c)), y(min(o, c))
+        p.append(f'<line x1="{x(i)}" y1="{y(h):.1f}" x2="{x(i)}" y2="{y(l):.1f}" stroke="{col}" stroke-width="1.5"/>'
+                 f'<rect x="{x(i)-4}" y="{top:.1f}" width="8" height="{max(bot-top,1.2):.1f}" fill="{col}"/>')
+        if f < 0.02 and i > 0: minimi.append((i, l))
+        if f > 0.98: massimi.append((i, h))
+        prev = c
+    # linee del canale
+    p.append(f'<line x1="{x0}" y1="{y(base(i0)):.1f}" x2="{x1}" y2="{y(base(i1)):.1f}" stroke="#15803d" stroke-width="2.5"/>')
+    p.append(f'<line x1="{x0}" y1="{y(base(i0)+larg):.1f}" x2="{x1}" y2="{y(base(i1)+larg):.1f}" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6 4"/>')
+    for k, (i, v) in enumerate(minimi[:2], 1):
+        p.append(f'<circle cx="{x(i)}" cy="{y(v)+10:.1f}" r="9" fill="#15803d"/><text x="{x(i)}" y="{y(v)+14:.1f}" text-anchor="middle" fill="#fff" font-weight="bold">{k}</text>')
+    p.append(f'<text x="{x0+4}" y="50" fill="#b91c1c" font-weight="bold">ZONA CARA (banda rossa) → vendo, obiettivo ↘</text>')
+    p.append(f'<text x="{x1-4}" y="{H-45}" text-anchor="end" fill="#15803d" font-weight="bold">↖ ZONA ECONOMICA (banda verde) → cerco l\'acquisto</text>')
+    p.append(f'<text x="{x0+4}" y="{H-12}" fill="#555">① ② = due minimi crescenti → linea inferiore · linea superiore = parallela sui massimi</text>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "canale.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+def medie():
+    """Prezzo che rimbalza sulla media mobile (supporto) in un trend rialzista."""
+    import math
+    W, H = 640, 260
+    n = 44
+    x = lambda i: 30 + i * 13.5
+    ma = lambda i: 40 + i * 0.8
+    lo_v, hi_v = 35, ma(n) + 16
+    y = lambda v: 15 + (hi_v - v) / (hi_v - lo_v) * (H - 45)
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+    prev = ma(0) + 12.6
+    tocchi = []
+    for i in range(n):
+        f = (math.cos(i / n * 2 * math.pi * 3) + 1) / 2
+        c = ma(i) + 0.6 + f * 12
+        o = prev
+        h, l = max(o, c) + 0.9, min(o, c) - 0.9
+        if f < 0.03:
+            l = ma(i) - 0.3
+            if not tocchi or i - tocchi[-1] > 2:
+                tocchi.append(i)
+        col = "#16a34a" if c >= o else "#dc2626"
+        top, bot = y(max(o, c)), y(min(o, c))
+        p.append(f'<line x1="{x(i)}" y1="{y(h):.1f}" x2="{x(i)}" y2="{y(l):.1f}" stroke="{col}" stroke-width="1.5"/>'
+                 f'<rect x="{x(i)-4}" y="{top:.1f}" width="8" height="{max(bot-top,1.2):.1f}" fill="{col}"/>')
+        prev = c
+    pts = " ".join(f"{x(i)},{y(ma(i)):.1f}" for i in range(n))
+    p.append(f'<polyline points="{pts}" fill="none" stroke="#16a34a" stroke-width="3" opacity="0.6"/>')
+    for i in tocchi:
+        p.append(f'<text x="{x(i)}" y="{y(ma(i))+22:.1f}" text-anchor="middle" fill="#15803d" font-weight="bold">↑ rimbalzo</text>')
+    p.append(f'<text x="{x(n-1)}" y="{H-12}" text-anchor="end" fill="#15803d" font-weight="bold">linea verde = PM 100, il "pavimento"</text>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "medie-supporto.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+canale()
+medie()

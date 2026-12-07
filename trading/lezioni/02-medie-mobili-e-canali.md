@@ -23,10 +23,18 @@ Sul grafico è una linea morbida che "segue" il prezzo.
 - Prezzo **sopra** tutte le medie, medie in ordine 20 > 40 > 100 > 200 e inclinate in su = tendenza rialzista sana.
 - Quando il prezzo scende **verso** una media e rimbalza, quella media fa da **supporto**.
 
+![Prezzo che rimbalza sulla media mobile](img/medie-supporto.svg)
+
+*La media fa da "pavimento": il prezzo scende, la tocca e riparte. Ogni rimbalzo è un'occasione nella zona economica.*
+
+**I tuoi colori su uCharts:** 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200.
+
 ## 2. Il canale rialzista
 1. Trova almeno **2 minimi crescenti** e uniscili con una linea → **linea inferiore** (supporto).
 2. Traccia una **parallela** che tocchi i massimi → **linea superiore** (resistenza).
 3. Più volte il prezzo tocca le linee e rimbalza, più il canale è affidabile.
+
+![Canale rialzista con zona economica e zona cara](img/canale.svg)
 
 | Zona | Dove | Cosa si fa |
 |---|---|---|

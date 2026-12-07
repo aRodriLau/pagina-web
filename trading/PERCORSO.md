@@ -3,7 +3,7 @@
 Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
 Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
 
-> 📍 **SEI QUI → Passo 5: Lezione 6 (pattern), poi Passo 6: Lezione 2 (medie e canali)**
+> 📍 **SEI QUI → Passo 6: Lezione 2 (medie e canali)** · resta aperto l'esercizio uCharts della Lezione 6
 
 ---
 
