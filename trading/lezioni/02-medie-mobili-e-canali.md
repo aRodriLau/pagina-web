@@ -19,6 +19,12 @@ Sul grafico è una linea morbida che "segue" il prezzo.
 - **MA 100:** per il libro è il **supporto più preciso** sul giornaliero.
 - **MA 200:** il lungo periodo. Prezzo sotto la 200 = per noi **niente acquisti**.
 
+**Medie in ordine o rovesciate:**
+
+![Medie in ordine e medie rovesciate](img/medie-ordine.svg)
+
+*Medie in ordine = forza, si cercano acquisti quando il prezzo torna verso le medie. Medie rovesciate = debolezza, niente acquisti. Se il prezzo è molto lontano sopra le medie non si vende: si aspetta che torni verso di loro.*
+
 **Cosa guardare:**
 - Prezzo **sopra** tutte le medie, medie in ordine 20 > 40 > 100 > 200 e inclinate in su = tendenza rialzista sana.
 - Quando il prezzo scende **verso** una media e rimbalza, quella media fa da **supporto**.

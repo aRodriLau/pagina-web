@@ -246,3 +246,50 @@ def canale_rotto():
 
 
 canale_rotto()
+
+
+def medie_ordine():
+    """Medie in ordine (rialzo) vs medie rovesciate (ribasso), colori uCharts dell'utente."""
+    import math
+    W, H = 640, 300
+    COL = {20: "#eab308", 40: "#dc2626", 100: "#16a34a", 200: "#9333ea"}
+    PER = {20: 4, 40: 8, 100: 20, 200: 40}   # periodi ridotti: il disegno è didattico
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+
+    def pannello(ox, segno, titolo, col_t, righe):
+        N, vis = 110, 60
+        serie = [100 + segno * 0.9 * i + 3 * math.sin(i / 3) for i in range(N)]
+        sma = {k: [sum(serie[i - n + 1:i + 1]) / n if i >= n - 1 else None for i in range(N)] for k, n in PER.items()}
+        tutti = serie[-vis:] + [v for k in sma for v in sma[k][-vis:]]
+        lo, hi = min(tutti) - 2, max(tutti) + 2
+        x = lambda i: ox + 15 + i * 3.9
+        y = lambda v: 45 + (hi - v) / (hi - lo) * 175
+        p.append(f'<text x="{ox+150}" y="26" text-anchor="middle" fill="{col_t}" font-weight="bold" font-size="14">{titolo}</text>')
+        pts = " ".join(f"{x(i):.1f},{y(serie[N-vis+i]):.1f}" for i in range(vis))
+        p.append(f'<polyline points="{pts}" fill="none" stroke="#111" stroke-width="1.4"/>')
+        for k in (200, 100, 40, 20):
+            pts = " ".join(f"{x(i):.1f},{y(sma[k][N-vis+i]):.1f}" for i in range(vis))
+            p.append(f'<polyline points="{pts}" fill="none" stroke="{COL[k]}" stroke-width="2.5"/>')
+        # etichette a destra, ordinate come le linee
+        ult = sorted(((sma[k][-1], k) for k in COL), reverse=True)
+        prev_y = -99
+        for v, k in ult:
+            ty = max(y(v) + 4, prev_y + 15)
+            prev_y = ty
+            p.append(f'<text x="{x(vis-1)+6:.1f}" y="{ty:.1f}" fill="{COL[k]}" font-weight="bold">PM {k}</text>')
+        for i, r in enumerate(righe):
+            p.append(f'<text x="{ox+150}" y="{248+i*16}" text-anchor="middle" fill="#333">{r}</text>')
+
+    pannello(5, +1, "IN ORDINE → tendenza RIALZISTA", "#15803d",
+             ["Dall'alto: 20 › 40 › 100 › 200, tutte in salita", "= forza → cerco acquisti sui ritorni"])
+    pannello(325, -1, "ROVESCIATE → tendenza RIBASSISTA", "#b91c1c",
+             ["Dall'alto: 200 › 100 › 40 › 20, tutte in discesa", "= debolezza → niente acquisti"])
+    p.append('<line x1="320" y1="40" x2="320" y2="280" stroke="#e5e7eb"/>')
+    p.append(f'<text x="{W-8}" y="{H-6}" text-anchor="end" fill="#999" font-size="10">linea nera = prezzo</text>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "medie-ordine.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+medie_ordine()
