@@ -8,8 +8,8 @@ Medie: 🟡 PM 20 · 🔴 PM 40 · 🟢 PM 100 · 🟣 PM 200
 | # | Domanda | Tua risposta | Correzione |
 |---|---|---|---|
 | 1 | Unisci 2 minimi crescenti (linea inferiore) e traccia la parallela sui massimi. Quante volte il prezzo ha toccato le linee? | | |
-| 2 | Su quale media il prezzo è rimbalzato più spesso (20, 40, 100 o 200)? | | |
-| 3 | Oggi il prezzo è in zona economica, a metà canale o in zona cara? | | |
+| 2 | Su quale media il prezzo è rimbalzato più spesso (20, 40, 100 o 200)? | PM 20 | ✅ Nei tratti di salita forte sì. Ma la PM 20 viene anche **attraversata** spesso: un rimbalzo vale solo se il prezzo tocca la media e **riparte su** con candela verde. Nelle correzioni più profonde il supporto vero è stato 🔴 PM 40 / 🟢 PM 100. |
+| 3 | Oggi il prezzo è in zona economica, a metà canale o in zona cara? | Zona cara | ✅ Vicino ai massimi A-B-C → non si compra, si aspetta. |
 | 4 | Il prezzo è sopra la PM 200? (se no → niente acquisti) | | |
 
 ## Domande di verifica
