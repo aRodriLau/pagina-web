@@ -25,7 +25,9 @@ Da solo sbaglia spesso: è una **conferma**, non un segnale.
 - **Barrette** = distanza tra blu e arancione (verdi sopra lo zero, rosse sotto).
 - **Blu incrocia sopra l'arancione ▲** = la spinta torna verso l'alto. Se succede **sotto lo zero** è ancora meglio: la discesa si sta esaurendo.
 - Nota nel disegno: l'incrocio arriva **qualche giorno dopo** il minimo del prezzo. Il MACD è sempre un po' in ritardo, per questo **conferma** e non anticipa.
-- Su uCharts: menu indicatori → **MACD**, impostazione **12, 26, 9**.
+- ⚠️ **uCharts non ha il MACD** (8 dic 2026: "Add indicator" offre solo MA ed EMA). Due soluzioni:
+  1. **TradingView** gratis (tradingview.com) → MSFT → *Indicatori* → **MACD** (12, 26, 9). Solo per guardare il MACD.
+  2. **Scorciatoia su uCharts:** aggiungi **EMA 12** ed **EMA 26**. Quando la EMA 12 incrocia **sopra** la EMA 26, la linea MACD passa sopra lo **zero**. Attenzione: è un segnale **più lento** dell'incrocio MACD/segnale.
 
 ## La linea ribassista oraria
 Durante la discesa verso la zona economica, sul grafico **a 1 ora** i massimi sono sempre più bassi.
