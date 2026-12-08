@@ -74,3 +74,11 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
   - tetto (linea ribassista) rotto: ❌ (tetto ≈ 485 $, PM 100 ≈ 497 $)
 - **Decisione: aspettare.** Primo segnale serio = chiusura sopra il tetto (~485 $), poi sopra la PM 100 (~497 $).
 - MACD: ancora da aggiungere (nessun pulsante "Indicatori" visibile nella barra destra; provare l'ingranaggio accanto a "MA 200").
+
+## EMA 12 / EMA 26 su uCharts (al posto del MACD) · metà ott – 8 dic 2026
+- Colori: 🟠 EMA 12 (veloce) · 🩷 EMA 26 (lenta).
+- **Ottobre – inizio novembre:** 🟠 sopra 🩷 → "MACD sopra lo zero", spinta rialzista.
+- **≈ 19-20 novembre:** 🟠 passa **sotto** 🩷 (stesso giorno della grande candela rossa) → "MACD sotto lo zero".
+- **Caso C (24-25 nov, tocco PM 100):** 🟠 sotto 🩷 e in discesa → **nessuna conferma** → altro motivo per cui era da evitare. ✅ conferma l'analisi.
+- **Oggi 8 dic:** 🟠 ancora molto sotto 🩷, sta appena smettendo di scendere → nessuna conferma. Serviranno diversi giorni di salita per un incrocio verso l'alto.
+- Settembre (caso B) non è nello screenshot: da verificare scorrendo a sinistra.
