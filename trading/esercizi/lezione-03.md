@@ -63,3 +63,14 @@ Obiettivo: almeno 2 situazioni per titolo della [watchlist](../watchlist.md), al
   - ✅ L'osservazione sulle medie è giusta: verso il 14 set la 🟢 PM 100 passa sopra la 🟣 PM 200 → ordine completo. Prima, con la 100 sotto la 200, la tendenza era meno solida.
   - ❌ Ma quello è un **incrocio di medie mobili sul grafico del prezzo**, non il MACD.
   - Il **MACD è un indicatore a parte**: si aggiunge dal menu indicatori e compare in un **riquadro separato sotto il grafico**, con una linea blu, una arancione e delle barrette. Negli screenshot finora **non c'è ancora**.
+
+## 8 dic 2026 · MSFT rimbalza sulla PM 200 (screenshot schermata intera)
+- Prezzo **472 $** (+2,95% in giornata, candela **non ancora chiusa**). Minimo del 4 dic ≈ **449 $**, proprio sulla 🟣 PM 200 (≈ 447 $).
+- Checklist strategia, oggi:
+  - 🟣 sopra PM 200: ✅ (ha tenuto)
+  - medie in ordine: ❌ (🟡 sotto 🔴, 🟡 ≈ 🟢)
+  - zona economica: 🟡 sul pavimento del canale ribassista + PM 200, ma non dentro un canale rialzista
+  - candela verde di conferma: ⏳ si giudica **alla chiusura**
+  - tetto (linea ribassista) rotto: ❌ (tetto ≈ 485 $, PM 100 ≈ 497 $)
+- **Decisione: aspettare.** Primo segnale serio = chiusura sopra il tetto (~485 $), poi sopra la PM 100 (~497 $).
+- MACD: ancora da aggiungere (nessun pulsante "Indicatori" visibile nella barra destra; provare l'ingranaggio accanto a "MA 200").
