@@ -26,7 +26,16 @@ Con il 10% a operazione, 10 perdite di fila ti lasciano circa il **35%**.
 ```
 quote = rischio in € ÷ (entrata − stop)
 ```
-Esempio: fondo 1.000 €, rischio 1% = 10 €, entrata 50 €, stop 47 € → 10 ÷ 3 = **3 quote**.
+La formula ha **due parti**: prima si fa la parentesi, poi la divisione.
+
+| Passo | Cosa calcoli | Esempio (fondo 1.000 €, entrata 80 €, stop 76 €) |
+|---|---|---|
+| 1 | **Rischio in €** = fondo × 1% | 1.000 × 1% = **10 €** (quanto posso perdere in tutto) |
+| 2 | **(entrata − stop)** | 80 − 76 = **4 €** (quanto perdo su 1 quota) |
+| 3 | **Quote** = passo 1 ÷ passo 2 | 10 ÷ 4 = 2,5 → per difetto **2 quote** |
+
+Altro esempio: entrata 50 €, stop 47 € → 10 ÷ 3 = 3,3 → **3 quote**.
+Con le commissioni Trade Republic (1 € + 1 €) togli 2 € dal rischio prima di dividere: (10 − 2) ÷ 3 = 2,6 → **2 quote**.
 Lo calcola la skill `position-sizer`: chiedi *"position-sizer: fondo 1000, entrata 50, stop 47, rischio 1%"*.
 
 ## 4. Il rapporto recompensa / riesgo (R/R)
