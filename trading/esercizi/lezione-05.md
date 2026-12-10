@@ -1,0 +1,10 @@
+# Esercizi · Lezione 5 (capire un'azienda)
+
+Lezione: [05-capire-un-azienda.md](../lezioni/05-capire-un-azienda.md)
+
+## Domande di verifica (spiegate con l'esempio della pizzeria)
+| # | Domanda | Risposta | Tua versione con parole tue |
+|---|---|---|---|
+| 1 | Ricavi in crescita ma utile in calo: cosa succede? | I **costi crescono più dei ricavi**: vende di più ma guadagna meno su ogni vendita (sconti, materie prime, stipendi, investimenti, interessi sui debiti). Margine netto in calo = campanello d'allarme, va capito il perché. | |
+| 2 | ROE 30% e ROA 3%: cosa fa sospettare? | **Molti debiti.** ROA = utile ÷ tutto ciò che l'azienda possiede (anche comprato a debito); ROE = utile ÷ soldi dei soci. Se ROE è 10 volte il ROA, l'azienda usa ~10 € di debito ogni 1 € dei soci: ROE "gonfiato" dai debiti, rischioso se gli affari peggiorano. | |
+| 3 | Perché un P/E molto alto è rischioso? | Paghi oggi molti anni di utili futuri (P/E 80 = 80 anni di utili attuali). Il prezzo contiene già una crescita fortissima: se la crescita delude anche di poco, il prezzo **crolla**. | |
