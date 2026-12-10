@@ -7,6 +7,7 @@
 | [PERCORSO.md](PERCORSO.md) | 🗺️ Il piano passo per passo, con checkbox |
 | [lezioni/](lezioni/) | 📖 6 lezioni da studiare, con esercizi e domande di verifica |
 | [strategia.md](strategia.md) | ⭐ La strategia "Canale rialzista" (dal libro), regole e checklist |
+| [formule.md](formule.md) | 🧮 Tutte le formule in una tabella (rischio, quote, R/R, margine, ROA, ROE, P/E) |
 | [routine-quotidiana.md](routine-quotidiana.md) | 📅 Cosa fare ogni mattina, sera e weekend |
 | [appunti/libro-cardona.md](appunti/libro-cardona.md) | 📚 Riassunto del libro + note critiche |
 | [appunti/seminario-dicembre-2026.md](appunti/seminario-dicembre-2026.md) | 📝 Modello per gli appunti del seminario |
