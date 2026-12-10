@@ -12,4 +12,7 @@ Lezione: [05-capire-un-azienda.md](../lezioni/05-capire-un-azienda.md)
 **Domande di verifica: 1 🟡 · 2 📖 spiegata · 3 🟡** → concetti nuovi, da ripassare con l'esercizio sulle aziende della watchlist.
 
 ## Esercizio · Microsoft ✅ (fatto insieme il 10 dic 2026)
-Numeri e lettura nella [scheda Microsoft](../schede/microsoft.md#numeri-dellazienda-lezione-5--aggiornati-10-dic-2026). Prossime: Nvidia, TSMC, ASML, Prysmian.
+Numeri e lettura nella [scheda Microsoft](../schede/microsoft.md#numeri-dellazienda-lezione-5--aggiornati-10-dic-2026). Prossime: TSMC, ASML, Prysmian.
+
+## Esercizio · Nvidia ✅ (10 dic 2026)
+Numeri nella [scheda Nvidia](../schede/nvidia.md). Confronto: margine 56% vs 40% (MSFT), ROE 76% vs 30%, P/E ≈ 27 per entrambe. Lezione: FY2023 = esempio reale di "ricavi fermi, utile crollato" (azienda ciclica).
