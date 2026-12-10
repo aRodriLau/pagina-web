@@ -20,3 +20,4 @@ Lezione: [04-gestione-del-rischio.md](../lezioni/04-gestione-del-rischio.md)
 | # | Situazione | Tua risposta | Correzione |
 |---|---|---|---|
 | 1 | Prezzo arriva all'obiettivo (88 €) e sale forte | b) aspetto 95 €, poi vendo | ❌ **a) vendo a 88 €.** È l'**avidità**. L'obiettivo è la linea alta del canale (zona cara): lì il prezzo di solito si gira. 95 € non ha nessuna base nel grafico. Il libro: si vende all'obiettivo. (Più avanti, dopo la demo, si potrà provare "vendo metà + alzo lo stop sull'altra metà", ma solo se scritto nel piano prima di entrare.) |
+| 2 | Dopo 2 perdite di fila vedo un titolo "buono" | b) mi fermo per oggi e scrivo nel diario | ✅ Giusto. Evita la **rabbia/voglia di rifarsi**. Il diario serve a capire se le perdite erano "normali" (piano seguito) o errori. Il titolo buono sarà ancora lì domani. |
