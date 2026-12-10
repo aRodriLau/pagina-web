@@ -15,3 +15,8 @@ Lezione: [04-gestione-del-rischio.md](../lezioni/04-gestione-del-rischio.md)
 - **Tua risposta:** A = 10 €, B = 5 €, quote = 10 ÷ 5 = **2** ✅
 - **Con commissioni:** (10 − 2) ÷ 5 = 1,6 → **1 quota**. Con 2 quote perderesti 10 € + 2 € = 12 € = 1,2% → sopra il limite.
 - **Lezione:** con un fondo piccolo le commissioni contano; quando il risultato è "quasi giusto" (2,0 esatto) controllare sempre con le commissioni.
+
+## Domande extra sulle emozioni
+| # | Situazione | Tua risposta | Correzione |
+|---|---|---|---|
+| 1 | Prezzo arriva all'obiettivo (88 €) e sale forte | b) aspetto 95 €, poi vendo | ❌ **a) vendo a 88 €.** È l'**avidità**. L'obiettivo è la linea alta del canale (zona cara): lì il prezzo di solito si gira. 95 € non ha nessuna base nel grafico. Il libro: si vende all'obiettivo. (Più avanti, dopo la demo, si potrà provare "vendo metà + alzo lo stop sull'altra metà", ma solo se scritto nel piano prima di entrare.) |
