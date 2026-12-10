@@ -22,6 +22,29 @@
 
 Fonte ufficiale delle date: sito *Microsoft Investor Relations* / comunicati di Microsoft.
 
+## Numeri dell'azienda (Lezione 5) · aggiornati 10 dic 2026
+Anno fiscale Microsoft = da luglio a giugno (FY2026 = luglio 2025 – giugno 2026). Valori in miliardi di $.
+
+| Anno fiscale | Ricavi | Utile netto | Margine netto |
+|---|---|---|---|
+| FY2022 | 198,3 | 72,7 | 36,7% |
+| FY2023 | 211,9 | 72,4 | 34,2% |
+| FY2024 | 245,1 | 88,1 | 35,9% |
+| FY2025 | 281,7 | 101,8 | 36,1% |
+| **FY2026** | **331,8** (+18%) | **133,7** (+31%; 128,8 senza guadagni OpenAI) | **40,3%** |
+
+| Indicatore | Valore FY2026 | Lettura |
+|---|---|---|
+| ROE = utile ÷ patrimonio soci (442,4) | **≈ 30%** | molto alto ✅ |
+| ROA = utile ÷ totale attivi (758,4) | **≈ 18%** | molto alto ✅ |
+| ROE ÷ ROA | ≈ 1,7 volte | pochi debiti rispetto ai mezzi propri (pizzeria "sana") ✅ |
+| P/E = prezzo ÷ utile per azione (472 $ ÷ 17,95 $) | **≈ 26** (8 dic 2026) | né economica né esagerata; da confrontare con aziende simili |
+
+**Le 6 domande:** 1 ✅ si spiega in 2 righe · 2 ✅ ricavi in crescita costante · 3 ✅ utile in crescita · 4 ✅ margine stabile/in aumento · 5 ✅ ROE alto **non** dovuto ai debiti · 6 🟡 P/E 26: prezzo "giusto", non a sconto.
+**Rischio da tenere d'occhio:** spese enormi in data center (capex). Se l'AI rende meno del previsto, il margine può scendere.
+
+Fonti: comunicato risultati FY2026 Q4 (29 lug 2026), 10-Q trimestre al 30 set 2026 (colonna 30 giu 2026). Anni precedenti: bilanci annuali Microsoft. Da ricontrollare quando esce il 10-K.
+
 ## Analisi grafico settimanale (data: )
 - **Tendenza:** rialzista / ribassista / laterale
 - **Medie mobili 20/50/200 settimane:** prezzo sopra o sotto?

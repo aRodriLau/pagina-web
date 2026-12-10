@@ -10,3 +10,6 @@ Lezione: [05-capire-un-azienda.md](../lezioni/05-capire-un-azienda.md)
 | 3 | Perché un P/E molto alto è rischioso? | Paghi oggi molti anni di utili futuri (P/E 80 = 80 anni di utili attuali). Il prezzo contiene già una crescita fortissima: se la crescita delude anche di poco, il prezzo **crolla**. | "Potrebbe fatturare di più ma guadagnare meno per i costi" → 🟡 È **una** delle cause possibili di delusione. Il punto chiave: col P/E alto il prezzo contiene già aspettative altissime; **qualsiasi** delusione (costi, crescita più lenta, concorrenza) fa scendere molto il prezzo. Esempio: P/E 80 → il mercato torna a P/E 25 → −69%. |
 
 **Domande di verifica: 1 🟡 · 2 📖 spiegata · 3 🟡** → concetti nuovi, da ripassare con l'esercizio sulle aziende della watchlist.
+
+## Esercizio · Microsoft ✅ (fatto insieme il 10 dic 2026)
+Numeri e lettura nella [scheda Microsoft](../schede/microsoft.md#numeri-dellazienda-lezione-5--aggiornati-10-dic-2026). Prossime: Nvidia, TSMC, ASML, Prysmian.
