@@ -27,6 +27,8 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
   - Esercizio: compilare la parte "fondamentali" delle 5 schede in [schede/](schede/)
 - [ ] **Passo 10** – Iniziare la [routine quotidiana](routine-quotidiana.md) e seguirla per 2 settimane
 
+- 📖 Studio anticipato (fase 4): [Lezione 7: opzioni, le basi](lezioni/07-opzioni-base.md) · **solo teoria**, nessuna operazione
+
 ## FASE 2 · Demo con dati reali (3 mesi, soldi finti)
 - [ ] **Passo 11** – Aprire la demo di uCharts con **1.000 €** finti → scegliere i titoli con il [semaforo](demo/selezione.md)
 - [ ] **Passo 12** – Prime 5 operazioni demo, ognuna annotata nel [diario](diario-simulato.md) **prima** di sapere come finisce

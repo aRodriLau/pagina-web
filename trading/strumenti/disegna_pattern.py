@@ -346,3 +346,42 @@ def macd_disegno():
 
 
 macd_disegno()
+
+
+def payoff_opzioni():
+    """Guadagno/perdita a scadenza: comprare una CALL e comprare una PUT (esempio didattico)."""
+    W, H = 640, 300
+    K, prem = 100, 5
+    lo, hi = 70, 130
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+
+    def pannello(ox, titolo, f, col, note):
+        x = lambda s: ox + 25 + (s - lo) / (hi - lo) * 260
+        y = lambda v: 150 - v * 3.2
+        p.append(f'<text x="{ox+155}" y="24" text-anchor="middle" font-weight="bold" font-size="12.5" fill="{col}">{titolo}</text>')
+        p.append(f'<rect x="{ox+25}" y="{y(0)}" width="260" height="{y(-20)-y(0)}" fill="#fee2e2"/>')
+        p.append(f'<rect x="{ox+25}" y="{y(30)}" width="260" height="{y(0)-y(30)}" fill="#dcfce7"/>')
+        p.append(f'<line x1="{ox+25}" y1="{y(0)}" x2="{ox+285}" y2="{y(0)}" stroke="#6b7280"/>')
+        p.append(f'<line x1="{x(K)}" y1="{y(30)}" x2="{x(K)}" y2="{y(-20)+4}" stroke="#9ca3af" stroke-dasharray="4 3"/>')
+        p.append(f'<text x="{x(K)}" y="{y(-20)+18}" text-anchor="middle" fill="#374151">strike 100 $</text>')
+        pts = " ".join(f"{x(s):.1f},{y(f(s)):.1f}" for s in range(lo, hi + 1))
+        p.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="3.5"/>')
+        p.append(f'<text x="{ox+30}" y="{y(28)}" fill="#15803d" font-size="11">guadagno</text>')
+        p.append(f'<text x="{ox+30}" y="{y(-17)}" fill="#b91c1c" font-size="11">perdita</text>')
+        p.append(f'<text x="{ox+155}" y="{y(-5)+14}" text-anchor="middle" fill="#b91c1c" font-weight="bold" font-size="11">perdita massima = premio (5 $)</text>' if False else '')
+        for i, r in enumerate(note):
+            p.append(f'<text x="{ox+155}" y="{250+i*16}" text-anchor="middle" fill="#333">{r}</text>')
+        p.append(f'<text x="{ox+285}" y="{y(0)-5}" text-anchor="end" fill="#6b7280" font-size="10">prezzo azione a scadenza →</text>')
+
+    pannello(5, "COMPRO una CALL (scommetto che SALE)", lambda s: max(s - K, 0) - prem, "#16a34a",
+             ["Sotto 100 $: perdo solo il premio (5 $)", "Sopra 105 $: guadagno, senza limite"])
+    pannello(325, "COMPRO una PUT (scommetto che SCENDE)", lambda s: max(K - s, 0) - prem, "#dc2626",
+             ["Sopra 100 $: perdo solo il premio (5 $)", "Sotto 95 $: guadagno"])
+    p.append('<line x1="320" y1="35" x2="320" y2="285" stroke="#e5e7eb"/>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "opzioni-payoff.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+payoff_opzioni()
