@@ -3,7 +3,7 @@
 Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
 Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
 
-> 📍 **SEI QUI → Passo 8: Lezione 4 (gestione del rischio)** · Lezione 3 quasi chiusa (manca solo verifica EMA a settembre)
+> 📍 **SEI QUI → Passo 9: Lezione 5 (capire un'azienda)** · Lezione 4 fatta, da ripassare: le 3 regole sulle emozioni (obiettivo, pareggio, stop)
 
 ---
 
@@ -21,7 +21,7 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
   - Esercizio: tracciare il canale di Microsoft e trovare quale media rispetta di più → [foglio esercizio](esercizi/lezione-02.md) ✅
 - [ ] **Passo 7** – 📖 [Lezione 3: la entrada perfecta](lezioni/03-entrada-perfecta.md)
   - Esercizio: trovare nel passato 2 entrate perfette (una vinta, una persa) per ognuna delle 5 aziende → [foglio esercizio](esercizi/lezione-03.md) · MSFT avviato (set ✅ / nov ❌) · domande 3/3 ✅
-- [ ] **Passo 8** – 📖 [Lezione 4: gestione del rischio](lezioni/04-gestione-del-rischio.md) → [foglio esercizio](esercizi/lezione-04.md)
+- [x] **Passo 8** – 📖 [Lezione 4: gestione del rischio](lezioni/04-gestione-del-rischio.md) → [foglio esercizio](esercizi/lezione-04.md) ✅ (ripasso emozioni)
   - Esercizio: calcolare quote e R/R per i 10 esempi del passo 7 con `position-sizer`
 - [ ] **Passo 9** – 📖 [Lezione 5: capire un'azienda](lezioni/05-capire-un-azienda.md)
   - Esercizio: compilare la parte "fondamentali" delle 5 schede in [schede/](schede/)

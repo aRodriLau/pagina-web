@@ -21,3 +21,6 @@ Lezione: [04-gestione-del-rischio.md](../lezioni/04-gestione-del-rischio.md)
 |---|---|---|---|
 | 1 | Prezzo arriva all'obiettivo (88 €) e sale forte | b) aspetto 95 €, poi vendo | ❌ **a) vendo a 88 €.** È l'**avidità**. L'obiettivo è la linea alta del canale (zona cara): lì il prezzo di solito si gira. 95 € non ha nessuna base nel grafico. Il libro: si vende all'obiettivo. (Più avanti, dopo la demo, si potrà provare "vendo metà + alzo lo stop sull'altra metà", ma solo se scritto nel piano prima di entrare.) |
 | 2 | Dopo 2 perdite di fila vedo un titolo "buono" | b) mi fermo per oggi e scrivo nel diario | ✅ Giusto. Evita la **rabbia/voglia di rifarsi**. Il diario serve a capire se le perdite erano "normali" (piano seguito) o errori. Il titolo buono sarà ancora lì domani. |
+| 3 | A metà strada (84 €), stop a 76 € | a) lo lascio a 76 € | ❌ **b) lo alzo a 80 € (pareggio / breakeven).** Regola della strategia: a metà strada verso l'obiettivo lo stop va al prezzo d'entrata → l'operazione diventa **a rischio zero** (perdi solo le commissioni). Lasciarlo a 76 € vuol dire poter trasformare un guadagno in una perdita piena. c) toglierlo: mai. |
+
+**Emozioni: 1/3 ✅ → ripassare: vendere all'obiettivo, stop a pareggio a metà strada, non uscire prima dello stop.**
