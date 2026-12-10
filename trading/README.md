@@ -13,6 +13,7 @@
 | [appunti/seminario-dicembre-2026.md](appunti/seminario-dicembre-2026.md) | 📝 Modello per gli appunti del seminario |
 | [fondo-trading.md](fondo-trading.md) | 💶 Il fondo trading fino a 1.000 € |
 | [watchlist.md](watchlist.md) + [schede/](schede/) | 🏢 Le aziende che studiamo |
+| [demo/selezione.md](demo/selezione.md) | 🔎 Demo: i 12 titoli e il semaforo per scegliere |
 | [diario-simulato.md](diario-simulato.md) | 📝 Il diario (generato dalla skill diario-trading) |
 | [SKILL-PROGETTO.md](SKILL-PROGETTO.md) | 🛠️ Le nostre skill: cosa fanno e cosa costruiremo |
 | [valutare-corso.md](valutare-corso.md) | 🎓 Checklist prima di pagare il corso da 700 € |

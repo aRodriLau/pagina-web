@@ -3,7 +3,7 @@
 Questo è il file da aprire **ogni volta**: dice dove sei e qual è il prossimo passo.
 Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** quando l'esercizio è fatto.
 
-> 📍 **SEI QUI → Passo 9: Lezione 5 (capire un'azienda)** · Lezione 4 fatta, da ripassare: le 3 regole sulle emozioni (obiettivo, pareggio, stop)
+> 📍 **SEI QUI → Passo 11: inizio demo su uCharts** · scelta titoli con il [semaforo](demo/selezione.md) · prima della 1ª operazione: ripasso delle 3 regole sulle emozioni
 
 ---
 
@@ -23,12 +23,12 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
   - Esercizio: trovare nel passato 2 entrate perfette (una vinta, una persa) per ognuna delle 5 aziende → [foglio esercizio](esercizi/lezione-03.md) · MSFT avviato (set ✅ / nov ❌) · domande 3/3 ✅
 - [x] **Passo 8** – 📖 [Lezione 4: gestione del rischio](lezioni/04-gestione-del-rischio.md) → [foglio esercizio](esercizi/lezione-04.md) ✅ (ripasso emozioni)
   - Esercizio: calcolare quote e R/R per i 10 esempi del passo 7 con `position-sizer`
-- [ ] **Passo 9** – 📖 [Lezione 5: capire un'azienda](lezioni/05-capire-un-azienda.md)
+- [x] **Passo 9** – 📖 [Lezione 5: capire un'azienda](lezioni/05-capire-un-azienda.md) ✅ (schede MSFT e NVDA fatte)
   - Esercizio: compilare la parte "fondamentali" delle 5 schede in [schede/](schede/)
 - [ ] **Passo 10** – Iniziare la [routine quotidiana](routine-quotidiana.md) e seguirla per 2 settimane
 
 ## FASE 2 · Demo con dati reali (3 mesi, soldi finti)
-- [ ] **Passo 11** – Aprire la demo di uCharts con **1.000 €** finti
+- [ ] **Passo 11** – Aprire la demo di uCharts con **1.000 €** finti → scegliere i titoli con il [semaforo](demo/selezione.md)
 - [ ] **Passo 12** – Prime 5 operazioni demo, ognuna annotata nel [diario](diario-simulato.md) **prima** di sapere come finisce
 - [ ] **Passo 13** – Revisione con Claude: cosa ha funzionato, cosa no → aggiornare la strategia
 - [ ] **Passo 14** – Altre 5+ operazioni demo (totale almeno 10)

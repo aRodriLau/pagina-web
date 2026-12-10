@@ -1,0 +1,37 @@
+# 🔎 Demo · come scegliere su cosa investire
+
+Lista di **studio per la demo** (soldi finti su uCharts), non consigli d'investimento.
+Ogni settimana (es. domenica) si passa la lista al **semaforo**: si opera solo sui 🟢.
+
+## 1. La lista demo (12 titoli)
+| # | Titolo | Simbolo uCharts | Gruppo | Perché è in lista |
+|---|---|---|---|---|
+| 1 | **S&P 500** (ETF) | SPY | 🌍 mercato | è il titolo su cui il libro ha costruito la strategia |
+| 2 | **Nasdaq 100** (ETF) | QQQ | 🌍 mercato | le 100 grandi tecnologiche |
+| 3 | Microsoft | MSFT | 🤖 AI | scheda ✅ |
+| 4 | Nvidia | NVDA | 🤖 AI | scheda ✅ |
+| 5 | TSMC | TSM | 🤖 AI | scheda da completare |
+| 6 | ASML | ASML | 🤖 AI | scheda da completare |
+| 7 | Alphabet (Google) | GOOGL | 🤖 AI | grande, solida |
+| 8 | Apple | AAPL | 💻 tecnologia | grande, solida, meno legata all'AI |
+| 9 | Visa | V | 💳 pagamenti | margini altissimi, si muove con calma |
+| 10 | JPMorgan | JPM | 🏦 banca | settore diverso |
+| 11 | Costco | COST | 🛒 consumi | settore diverso, molto stabile |
+| 12 | Eli Lilly | LLY | 💊 farmaci | settore diverso |
+
+Regola: **massimo 30% del fondo in 🤖 AI** (MSFT, NVDA, TSM, ASML, GOOGL si muovono insieme).
+Prysmian (Milano) resta in studio, ma per la demo usiamo titoli USA con grafici più regolari.
+
+## 2. Il semaforo (grafico giornaliero, medie 20/40/100/200)
+| Domanda | Sì → | No → |
+|---|---|---|
+| A · Prezzo **sopra la 🟣 PM 200**? | vai avanti | 🔴 scartato |
+| B · Medie **in ordine** 🟡 > 🔴 > 🟢 > 🟣? | vai avanti | 🟡 osservare |
+| C · Si vede un **canale rialzista** (2 minimi crescenti)? | vai avanti | 🟡 osservare |
+| D · Prezzo in **zona economica** (linea bassa / 🟢 PM 100)? | 🟢 **pronto**: aspetto martello + candela verde | 🟡 in attesa che scenda |
+| E · Trimestrale **nelle prossime 2 settimane**? | ⛔ niente operazioni | ok |
+
+## 3. Tabella settimanale
+| Settimana | Titolo | A | B | C | D | E | Semaforo | Note |
+|---|---|---|---|---|---|---|---|---|
+| 7–11 dic 2026 | MSFT | ✅ appena sopra | ❌ 🟡 sotto 🔴 | ❌ canale ribassista | — | ok (fine gen) | 🟡 osservare | rimbalzo su PM 200; serve rottura del tetto (~485 $) |
