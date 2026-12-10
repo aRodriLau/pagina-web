@@ -16,4 +16,4 @@ per imparare a leggere il grafico, Nvidia la più nervosa (stop più larghi → 
 Quando mi mandi il tuo elenco, aggiungiamo gli altri titoli qui sotto.
 
 ## Da aggiungere
--
+- **Anthropic (ANT, Nasdaq)** · IPO annunciata (S-1 depositato il 26 ott 2026), data di quotazione non confermata al 10 dic 2026. Solo **osservazione**: niente PM 200 per ~10 mesi dopo la quotazione → la strategia non si applica. Leggere l'S-1 (ricavi, perdite, rischi). ⚠️ Diffidare di chi vende azioni "pre-IPO". Nota: Claude è un prodotto di Anthropic → parere non neutrale.
