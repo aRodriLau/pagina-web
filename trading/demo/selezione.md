@@ -35,3 +35,5 @@ Prysmian (Milano) resta in studio, ma per la demo usiamo titoli USA con grafici 
 | Settimana | Titolo | A | B | C | D | E | Semaforo | Note |
 |---|---|---|---|---|---|---|---|---|
 | 7–11 dic 2026 | MSFT | ✅ appena sopra | ❌ 🟡 sotto 🔴 | ❌ canale ribassista | — | ok (fine gen) | 🟡 osservare | rimbalzo su PM 200; serve rottura del tetto (~485 $) |
+| 7–11 dic 2026 | SPY | ❓ sulla PM 200 (da confermare con zoom 6 mesi) | ❌ medie veloci in discesa | ❌ | — | — (ETF) | 🟡/🔴 osservare | quadro lungo rialzista; discesa veloce recente |
+| 7–11 dic 2026 | QQQ (642,85 $) | ❌ **sotto** la PM 200 | ❌ 🔴 PM 40 scende sotto la 🟣 | ❌ massimi decrescenti | — | — (ETF) | 🔴 **niente acquisti** | candele rosse lunghe con ombre profonde: discesa forte, tecnologia più debole di SPY |
