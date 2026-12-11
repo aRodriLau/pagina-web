@@ -3,7 +3,7 @@
 Lista di **studio per la demo** (soldi finti su uCharts), non consigli d'investimento.
 Ogni settimana (es. domenica) si passa la lista al **semaforo**: si opera solo sui 🟢.
 
-## 1. La lista demo (12 titoli)
+## 1. La lista demo (15 titoli)
 | # | Titolo | Simbolo uCharts | Gruppo | Perché è in lista |
 |---|---|---|---|---|
 | 1 | **S&P 500** (ETF) | SPY | 🌍 mercato | è il titolo su cui il libro ha costruito la strategia |
@@ -18,6 +18,9 @@ Ogni settimana (es. domenica) si passa la lista al **semaforo**: si opera solo s
 | 10 | JPMorgan | JPM | 🏦 banca | settore diverso |
 | 11 | Costco | COST | 🛒 consumi | settore diverso, molto stabile |
 | 12 | Eli Lilly | LLY | 💊 farmaci | settore diverso |
+| 13 | Meta (Facebook, Instagram) | META | 🤖 AI | spende moltissimo in AI → conta nel 30% AI |
+| 14 | Netflix | NFLX | 🎬 streaming | tecnologia ma non AI; trimestrale di solito metà gennaio |
+| 15 | Oro (ETF) | GLD | 🥇 materia prima | protezione; niente utili, solo grafico |
 
 Regola: **massimo 30% del fondo in 🤖 AI** (MSFT, NVDA, TSM, ASML, GOOGL si muovono insieme).
 Prysmian (Milano) resta in studio, ma per la demo usiamo titoli USA con grafici più regolari.
