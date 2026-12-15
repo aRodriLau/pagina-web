@@ -59,3 +59,4 @@ Prysmian (Milano) resta in studio, ma per la demo usiamo titoli USA con grafici 
 | **Visa**, **Lilly**, Costco, Apple | SPY, Microsoft, Meta | QQQ, oro, Netflix, JPM, Google, Nvidia |
 
 Lettura: tecnologia/AI, banche e oro deboli; pagamenti, farmaci e consumi forti (**forza relativa**).
+| 15 dic 2026 | ANT (128,77 $, candela non chiusa) | — (non esiste ancora) | — (nessuna media: ~18 giorni di borsa) | ✅ dal minimo ≈ 73 $ minimi e massimi crescenti | — | — | ⚪ **solo osservazione**: IPO 83 $ → sceso sotto (≈ 73-76 $) → risalita a 128 $ (+55% sull'IPO). Ombra lunga sopra a ≈ 132 $ = venditori. Niente strategia finché non esistono le medie. Conflitto d'interesse: Claude è di Anthropic |
