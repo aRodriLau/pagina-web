@@ -27,6 +27,8 @@ Regola d'oro per le divisioni: **quello che vuoi misurare va sopra, il totale va
 | **Controllo debiti** | ROE ÷ ROA | 30 ÷ 18 = **1,7** | se molto alto (es. 10) = tanti debiti ⚠️ |
 | **EPS** (utile per azione) | utile ÷ numero di azioni | ≈ **17,95 $** | lo trovi già scritto |
 | **P/E** | prezzo azione ÷ EPS (stessa valuta!) | 472 ÷ 17,95 = **≈ 26** | confronta con aziende simili |
+| **Rendimento da dividendo** | dividendo annuo ÷ prezzo × 100 | 2 ÷ 70 = **≈ 2,9%** | 2–5%; sopra 7-8% sospetto |
+| **Payout** | dividendo ÷ EPS × 100 | 2 ÷ 2,8 = **≈ 70%** | sotto 60-75% |
 | **ROI** (di un'operazione) | guadagno ÷ soldi investiti × 100 | 16 ÷ 160 = **10%** | |
 
 Dove trovare i dati: prezzo su **uCharts** (in $); EPS e P/E su **stockanalysis.com** o **Yahoo Finance** ("EPS (ttm)", "PE Ratio") o nel comunicato risultati dell'azienda.
