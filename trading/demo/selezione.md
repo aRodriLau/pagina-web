@@ -51,3 +51,11 @@ Prysmian (Milano) resta in studio, ma per la demo usiamo titoli USA con grafici 
 | 15 dic 2026 | GOOGL (266,33 $) | ❌ molto sotto (🟣 ≈ 335 $) | ❌ **rovesciate** 🟣 > 🟢 > 🔴 > 🟡; la 🟢 PM 100 è passata **sotto** la 🟣 PM 200 (≈ inizio-metà nov) | ❌ | — | ok (fine gen/inizio feb) | 🔴 **niente acquisti** | da ≈ 355 $ (set) a 266 $ ≈ −25% (per recuperare serve ≈ +33%). Salti in giù a inizio e metà ottobre (motivo da verificare). ≈ 1-2 dic tentativo di risalita sopra la 🟡, respinto dalla 🔴 (soffitto) |
 | 15 dic 2026 | META (666,89 $) | ✅ sopra (🟣 ≈ 628 $) | 🟡 **intrecciate**: tutte strette tra ≈ 628 e 640 $ (🟢 > 🔴 ≈ 🟡 > 🟣); la 🟡 sale, la 🔴 scende | 🟡 dopo il minimo ≈ 558 $ forte risalita (+19%), ora massimi ≈ 684-690 $ | ❌ lontano sopra le medie | ok (fine gennaio) | 🟡 **osservare** | medie strette = indecisione/lateralità. Se si "aprono" verso l'alto (🟡 > 🔴 > 🟢 > 🟣) può iniziare un nuovo trend rialzista; zona da guardare ≈ 640 $ (🟢 PM 100) |
 | 15 dic 2026 | NVDA (121,04 $) | ❌ molto sotto (🟣 ≈ 200 $) | ❌ **rovesciate** 🟢 ≈ 🟣 > 🔴 > 🟡; la 🟢 sta passando sotto la 🟣 | ❌ massimi e minimi sempre più bassi | — | ok (fine febbraio) | 🔴 **niente acquisti, a lungo** | da ≈ 215-217 $ (ott) a 121 $ ≈ **−44%** (per tornare servirebbe ≈ +78%). Candela rossa enorme ≈ 20 nov (−12% in un giorno; forse la trimestrale, da verificare). P/E sceso a ≈ 15 |
+| 15 dic 2026 | TSM, ASML | — | — | — | — | — | ⚪ **non disponibili su uCharts** (neanche cercando il simbolo) | saltati per la demo; eventualmente si guardano su TradingView o Trade Republic |
+
+### Riepilogo giro completo · 15 dic 2026
+| 🟢 forti (candidati) | 🟡 osservare | 🔴 scartati |
+|---|---|---|
+| **Visa**, **Lilly**, Costco, Apple | SPY, Microsoft, Meta | QQQ, oro, Netflix, JPM, Google, Nvidia |
+
+Lettura: tecnologia/AI, banche e oro deboli; pagamenti, farmaci e consumi forti (**forza relativa**).
