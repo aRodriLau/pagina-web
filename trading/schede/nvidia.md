@@ -33,6 +33,7 @@ Anno fiscale Nvidia = da febbraio a fine gennaio (FY2026 = feb 2025 – 25 gen 2
 | ROE = utile ÷ patrimonio soci (157,3) | **≈ 76%** | eccezionale |
 | ROE ÷ ROA | ≈ 1,3 volte | pochissimi debiti ✅ |
 | P/E sugli ultimi 12 mesi (EPS ttm ≈ 7,91 $) | **≈ 27** (prezzo 217 $ al 19 ott 2026) | simile a Microsoft, ma con crescita molto più veloce |
+| **P/E al 15 dic 2026** (121,04 $ ÷ 7,91 $) | **≈ 15** | crollato con il prezzo (−44% da ottobre): "costa poco" **oppure** il mercato teme che gli utili scendano (azienda ciclica). Basso P/E da solo non è un motivo per comprare |
 | P/E sull'anno fiscale 2026 (EPS 4,90 $) | ≈ 44 | mostra quanto conta usare l'EPS più recente (ttm) |
 
 **Le 6 domande:** 1 ✅ chip per AI (data center = 194 su 216 mld) · 2 ✅ ricavi esplosi · 3 ✅ utile esploso · 4 ✅ margine altissimo · 5 ✅ ROE altissimo senza debiti · 6 🟡 P/E ≈ 27 non caro **se** la crescita continua.
