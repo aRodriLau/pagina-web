@@ -1,5 +1,7 @@
 # 🔎 Demo · come scegliere su cosa investire
 
+👉 Classifica riassuntiva: [classifica.md](classifica.md)
+
 Lista di **studio per la demo** (soldi finti su uCharts), non consigli d'investimento.
 Ogni settimana (es. domenica) si passa la lista al **semaforo**: si opera solo sui 🟢.
 
