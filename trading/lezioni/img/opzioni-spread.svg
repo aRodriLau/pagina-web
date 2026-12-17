@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="sans-serif" font-size="12">
+<rect width="640" height="300" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="160" y="24" text-anchor="middle" font-weight="bold" font-size="12.5" fill="#16a34a">CALL semplice (strike 100, costa 5 $)</text>
+<rect x="30" y="140.0" width="260" height="50.400000000000006" fill="#fee2e2"/>
+<rect x="30" y="47.599999999999994" width="260" height="92.4" fill="#dcfce7"/>
+<line x1="30" y1="140.0" x2="290" y2="140.0" stroke="#6b7280"/>
+<line x1="127.5" y1="47.599999999999994" x2="127.5" y2="194.4" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<text x="127.5" y="208.4" text-anchor="middle" fill="#374151" font-size="11">100 $</text>
+<polyline points="30.0,161.0 36.5,161.0 43.0,161.0 49.5,161.0 56.0,161.0 62.5,161.0 69.0,161.0 75.5,161.0 82.0,161.0 88.5,161.0 95.0,161.0 101.5,161.0 108.0,161.0 114.5,161.0 121.0,161.0 127.5,161.0 134.0,156.8 140.5,152.6 147.0,148.4 153.5,144.2 160.0,140.0 166.5,135.8 173.0,131.6 179.5,127.4 186.0,123.2 192.5,119.0 199.0,114.8 205.5,110.6 212.0,106.4 218.5,102.2 225.0,98.0 231.5,93.8 238.0,89.6 244.5,85.4 251.0,81.2 257.5,77.0 264.0,72.8 270.5,68.6 277.0,64.4 283.5,60.2 290.0,56.0" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+<text x="35" y="60.2" fill="#15803d" font-size="11">guadagno</text>
+<text x="35" y="177.8" fill="#b91c1c" font-size="11">perdita</text>
+<text x="160" y="250" text-anchor="middle" fill="#333">Perdita massima: 5 $</text>
+<text x="160" y="266" text-anchor="middle" fill="#333">Guadagno: senza limite (sopra 105 $)</text>
+<text x="480" y="24" text-anchor="middle" font-weight="bold" font-size="12.5" fill="#2563eb">SPREAD rialzista (100/110, costa 3 $)</text>
+<rect x="350" y="140.0" width="260" height="50.400000000000006" fill="#fee2e2"/>
+<rect x="350" y="47.599999999999994" width="260" height="92.4" fill="#dcfce7"/>
+<line x1="350" y1="140.0" x2="610" y2="140.0" stroke="#6b7280"/>
+<line x1="447.5" y1="47.599999999999994" x2="447.5" y2="194.4" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<text x="447.5" y="208.4" text-anchor="middle" fill="#374151" font-size="11">compro 100</text>
+<line x1="512.5" y1="47.599999999999994" x2="512.5" y2="194.4" stroke="#9ca3af" stroke-dasharray="4 3"/>
+<text x="512.5" y="208.4" text-anchor="middle" fill="#374151" font-size="11">vendo 110</text>
+<polyline points="350.0,152.6 356.5,152.6 363.0,152.6 369.5,152.6 376.0,152.6 382.5,152.6 389.0,152.6 395.5,152.6 402.0,152.6 408.5,152.6 415.0,152.6 421.5,152.6 428.0,152.6 434.5,152.6 441.0,152.6 447.5,152.6 454.0,148.4 460.5,144.2 467.0,140.0 473.5,135.8 480.0,131.6 486.5,127.4 493.0,123.2 499.5,119.0 506.0,114.8 512.5,110.6 519.0,110.6 525.5,110.6 532.0,110.6 538.5,110.6 545.0,110.6 551.5,110.6 558.0,110.6 564.5,110.6 571.0,110.6 577.5,110.6 584.0,110.6 590.5,110.6 597.0,110.6 603.5,110.6 610.0,110.6" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<text x="355" y="60.2" fill="#15803d" font-size="11">guadagno</text>
+<text x="355" y="177.8" fill="#b91c1c" font-size="11">perdita</text>
+<text x="480" y="250" text-anchor="middle" fill="#333">Perdita massima: 3 $ (meno della call)</text>
+<text x="480" y="266" text-anchor="middle" fill="#333">Guadagno massimo: 7 $ (da 110 $ in su)</text>
+<line x1="320" y1="35" x2="320" y2="285" stroke="#e5e7eb"/>
+</svg>

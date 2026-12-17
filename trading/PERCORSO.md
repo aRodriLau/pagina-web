@@ -28,6 +28,7 @@ Ogni passo ha un documento da studiare e un esercizio. Si va avanti **solo** qua
 - [ ] **Passo 10** – Iniziare la [routine quotidiana](routine-quotidiana.md) e seguirla per 2 settimane
 
 - 📖 Studio anticipato (fase 4): [Lezione 7: opzioni, le basi](lezioni/07-opzioni-base.md) · **solo teoria**, nessuna operazione vera
+- 📖 [Lezione 8: gli spread](lezioni/08-spread.md) (call, put e spread sono le opzioni del libro) · solo teoria e simulazione
 - 🧪 Deciso il 17 dic 2026: durante la demo, per ogni operazione con le azioni si fa anche una **call simulata su carta** (skill `options-strategy-advisor`) e si confrontano i risultati. Le opzioni vere solo dopo demo + prime operazioni reali, con un broker che le offre (Trade Republic no)
 
 ## FASE 2 · Demo con dati reali (3 mesi, soldi finti)

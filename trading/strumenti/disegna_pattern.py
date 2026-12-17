@@ -385,3 +385,42 @@ def payoff_opzioni():
 
 
 payoff_opzioni()
+
+
+def payoff_spread():
+    """Confronto a scadenza: call semplice vs spread rialzista (bull call spread)."""
+    W, H = 640, 300
+    lo, hi = 85, 125
+    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">',
+         f'<rect width="{W}" height="{H}" rx="8" fill="#ffffff" stroke="#e5e7eb"/>']
+
+    def pannello(ox, titolo, f, col, strikes, note):
+        x = lambda s: ox + 25 + (s - lo) / (hi - lo) * 260
+        y = lambda v: 140 - v * 4.2
+        p.append(f'<text x="{ox+155}" y="24" text-anchor="middle" font-weight="bold" font-size="12.5" fill="{col}">{titolo}</text>')
+        p.append(f'<rect x="{ox+25}" y="{y(0)}" width="260" height="{y(-12)-y(0)}" fill="#fee2e2"/>')
+        p.append(f'<rect x="{ox+25}" y="{y(22)}" width="260" height="{y(0)-y(22)}" fill="#dcfce7"/>')
+        p.append(f'<line x1="{ox+25}" y1="{y(0)}" x2="{ox+285}" y2="{y(0)}" stroke="#6b7280"/>')
+        for k, lab in strikes:
+            p.append(f'<line x1="{x(k)}" y1="{y(22)}" x2="{x(k)}" y2="{y(-12)+4}" stroke="#9ca3af" stroke-dasharray="4 3"/>')
+            p.append(f'<text x="{x(k)}" y="{y(-12)+18}" text-anchor="middle" fill="#374151" font-size="11">{lab}</text>')
+        pts = " ".join(f"{x(s):.1f},{y(f(s)):.1f}" for s in range(lo, hi + 1))
+        p.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="3.5"/>')
+        p.append(f'<text x="{ox+30}" y="{y(19)}" fill="#15803d" font-size="11">guadagno</text>')
+        p.append(f'<text x="{ox+30}" y="{y(-9)}" fill="#b91c1c" font-size="11">perdita</text>')
+        for i, r in enumerate(note):
+            p.append(f'<text x="{ox+155}" y="{250+i*16}" text-anchor="middle" fill="#333">{r}</text>')
+
+    pannello(5, "CALL semplice (strike 100, costa 5 $)", lambda s: max(s - 100, 0) - 5, "#16a34a",
+             [(100, "100 $")],
+             ["Perdita massima: 5 $", "Guadagno: senza limite (sopra 105 $)"])
+    pannello(325, "SPREAD rialzista (100/110, costa 3 $)", lambda s: max(s - 100, 0) - max(s - 110, 0) - 3, "#2563eb",
+             [(100, "compro 100"), (110, "vendo 110")],
+             ["Perdita massima: 3 $ (meno della call)", "Guadagno massimo: 7 $ (da 110 $ in su)"])
+    p.append('<line x1="320" y1="35" x2="320" y2="285" stroke="#e5e7eb"/>')
+    p.append('</svg>')
+    with open(os.path.join(OUT, "opzioni-spread.svg"), "w") as fh:
+        fh.write("\n".join(p))
+
+
+payoff_spread()
