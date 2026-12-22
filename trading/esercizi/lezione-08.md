@@ -42,3 +42,8 @@ Schema da usare sempre: **1) saldo di oggi** (pago − incasso) · **2) caso peg
 8. Oggi −5 + 2 = **−3 $** · a 85 $: la put 100 vale 15, la put 90 venduta costa 5 → +10 − 3 = **+7 $** (massimo) · a 105 $: tutte e due scadono a zero → **−3 $**
 9. a) **Falso** · b) **Vero** · c) **Falso** (ha il tetto) · d) **Vero**
 </details>
+
+## Risposte all'allenamento (22 dic 2026)
+| # | Tua risposta | Correzione |
+|---|---|---|
+| 1 | 78 $ → "perdo 2, non pago i 3 perché è sotto lo strike" · 80 $ → pareggio · 90 $ → +7 | 🟡 90 $ ✅. 78 $ ❌: i 3 $ di premio li hai **già pagati oggi**, sotto lo strike la call scade a zero → **−3 $** (non −2: la distanza 78→80 non conta). Pareggio ❌: non a 80 ma a **83 $** (strike + premio); a 80 $ sei ancora a **−3 $**. Stesso errore della TV: dimenticare il premio pagato all'inizio |
