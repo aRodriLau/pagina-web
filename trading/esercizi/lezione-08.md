@@ -47,3 +47,4 @@ Schema da usare sempre: **1) saldo di oggi** (pago − incasso) · **2) caso peg
 | # | Tua risposta | Correzione |
 |---|---|---|
 | 1 | 78 $ → "perdo 2, non pago i 3 perché è sotto lo strike" · 80 $ → pareggio · 90 $ → +7 | 🟡 90 $ ✅. 78 $ ❌: i 3 $ di premio li hai **già pagati oggi**, sotto lo strike la call scade a zero → **−3 $** (non −2: la distanza 78→80 non conta). Pareggio ❌: non a 80 ma a **83 $** (strike + premio); a 80 $ sei ancora a **−3 $**. Stesso errore della TV: dimenticare il premio pagato all'inizio |
+| 2 | "Non capisco, secondo me guadagno solo 7" | 🟡 7 = 10 − 3: hai tolto il premio pagato ma non hai aggiunto l'**incasso** della call venduta. Oggi −3 + 1 = **−2 $**. Massimo: 10 − 2 = **+8 $** (+800 $ a contratto). Perdita massima **−2 $** (−200 $). Pareggio **82 $** (80 + 2) |
