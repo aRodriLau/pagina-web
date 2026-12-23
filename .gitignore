@@ -1,0 +1,8 @@
+node_modules/
+cypress/results/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/fixtures/link-attesi.json
+cypress.env.json
+*.xlsx

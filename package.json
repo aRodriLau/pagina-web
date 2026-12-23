@@ -1,0 +1,25 @@
+{
+  "name": "pagina-web",
+  "version": "1.0.0",
+  "description": "Repository web page",
+  "scripts": {
+    "test": "cypress run",
+    "test:percorso": "cypress run --spec cypress/e2e/percorso-link.cy.js",
+    "test:destinazioni": "cypress run --spec cypress/e2e/destinazioni.cy.js",
+    "cypress": "cypress open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aRodriLau/pagina-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aRodriLau/pagina-web/issues"
+  },
+  "homepage": "https://github.com/aRodriLau/pagina-web#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
