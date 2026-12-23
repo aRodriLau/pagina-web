@@ -91,9 +91,15 @@ def main():
                              cod, arg, luoghi, atteso, trovato, esito, v["file"]])
 
     dest = []
+    # facoltativo: pagine aperte con un browser vero, {"url", "status"}
+    browser = {b["url"]: b["status"] for b in righe("browser.jsonl")}
     for d in righe("destinazioni.jsonl"):
         usato = sorted({v["concessionaria"] for v in voci if d["url"] in v["attesi"].values()})
-        if d["status"] >= 500:
+        if d["status"] == 403 and browser.get(d["url"]) == 200:
+            esito, nota = "OK", "Il sito blocca le richieste automatiche (403), ma la pagina si apre con un browser"
+        elif d["status"] == 403:
+            esito, nota = "DA VERIFICARE", "Il sito blocca le richieste automatiche: aprire il link a mano"
+        elif d["status"] >= 500:
             esito, nota = "DA VERIFICARE", "Il server non ha risposto correttamente durante il test"
         elif d["status"] >= 400:
             esito, nota = "ERRORE", "Pagina non trovata o rifiutata"
